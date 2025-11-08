@@ -1,0 +1,86 @@
+[
+  {
+    "rubro_id": 1,
+    "nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+  },
+  {
+    "rubro_id": 2,
+    "nombre": "EXPLOTACIÓN DE MINAS Y CANTERAS"
+  },
+  {
+    "rubro_id": 3,
+    "nombre": "INDUSTRIA MANUFACTURERA"
+  },
+  {
+    "rubro_id": 4,
+    "nombre": "SUMINISTRO DE ELECTRICIDAD, GAS, VAPOR Y AIRE ACONDICIONADO"
+  },
+  {
+    "rubro_id": 5,
+    "nombre": "SUMINISTRO DE AGUA; EVACUACIÓN DE AGUAS RESIDUALES, GESTIÓN DE DESECHOS Y DESCONTAMINACIÓN"
+  },
+  {
+    "rubro_id": 6,
+    "nombre": "CONSTRUCCIÓN"
+  },
+  {
+    "rubro_id": 7,
+    "nombre": "COMERCIO AL POR MAYOR Y AL POR MENOR; REPARACIÓN DE VEHICULOS AUTOMOTORES Y MOTOCICLETAS"
+  },
+  {
+    "rubro_id": 8,
+    "nombre": "TRANSPORTE Y ALMACENAMIENTO"
+  },
+  {
+    "rubro_id": 9,
+    "nombre": "ACTIVIDADES DE ALOJAMIENTO Y DE SERVICIO DE COMIDAS"
+  },
+  {
+    "rubro_id": 10,
+    "nombre": "INFORMACIÓN Y COMUNICACIONES"
+  },
+  {
+    "rubro_id": 11,
+    "nombre": "ACTIVIDADES FINANCIERAS Y DE SEGUROS"
+  },
+  {
+    "rubro_id": 12,
+    "nombre": "ACTIVIDADES INMOBILIARIAS"
+  },
+  {
+    "rubro_id": 13,
+    "nombre": "ACTIVIDADES PROFESIONALES, CIENTIFICAS Y TÉCNICAS"
+  },
+  {
+    "rubro_id": 14,
+    "nombre": "ACTIVIDADES DE SERVICIOS ADMINISTRATIVOS Y DE APOYO"
+  },
+  {
+    "rubro_id": 15,
+    "nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; PLANES DE SEGURIDAD SOCIAL DE AFILIACIÓN OBLIGATORIA"
+  },
+  {
+    "rubro_id": 16,
+    "nombre": "ENSEÑANZA"
+  },
+  {
+    "rubro_id": 17,
+    "nombre": "ACTIVIDADES DE ATENCIÓN DE LA SALUD HUMANA Y DE ASISTENCIA SOCIAL"
+  },
+  {
+    "rubro_id": 18,
+    "nombre": "ACTIVIDADES ARTÍSTICAS, DE ENTRETENIMIENTO Y RECREATIVAS"
+  },
+  {
+    "rubro_id": 19,
+    "nombre": "OTRAS ACTIVIDADES DE SERVICIOS"
+  },
+  {
+    "rubro_id": 20,
+    "nombre": "ACTIVIDADES DE LOS HOGARES COMO EMPLEADORES; ACTIVIDADES NO DIFERENCIADAS DE LOS HOGARES"
+  },
+  {
+    "rubro_id": 21,
+    "nombre": "ACTIVIDADES DE ORGANIZACIONES Y ÓRGANOS EXTRATERRITORIALES"
+  }
+]

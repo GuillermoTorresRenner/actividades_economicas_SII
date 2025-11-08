@@ -1,0 +1,4046 @@
+[
+  {
+    "actividad_id": 1,
+    "codigo": "011101",
+    "nombre": "CULTIVO DE TRIGO",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 2,
+    "codigo": "011102",
+    "nombre": "CULTIVO DE MAÍZ",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 3,
+    "codigo": "011103",
+    "nombre": "CULTIVO DE AVENA",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 4,
+    "codigo": "011104",
+    "nombre": "CULTIVO DE CEBADA",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 5,
+    "codigo": "011105",
+    "nombre": "CULTIVO DE OTROS CEREALES (EXCEPTO TRIGO, MAÍZ, AVENA Y CEBADA)",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 6,
+    "codigo": "011106",
+    "nombre": "CULTIVO DE POROTOS",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 7,
+    "codigo": "011107",
+    "nombre": "CULTIVO DE LUPINO",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 8,
+    "codigo": "011108",
+    "nombre": "CULTIVO DE OTRAS LEGUMBRES (EXCEPTO POROTOS Y LUPINO)",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 9,
+    "codigo": "011109",
+    "nombre": "CULTIVO DE SEMILLAS DE RAPS",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 10,
+    "codigo": "011110",
+    "nombre": "CULTIVO DE SEMILLAS DE MARAVILLA (GIRASOL)",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 11,
+    "codigo": "011111",
+    "nombre": "CULTIVO DE SEMILLAS DE CEREALES, LEGUMBRES Y OLEAGINOSAS (EXCEPTO SEMILLAS DE RAPS Y MARAVILLA)",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 12,
+    "codigo": "011200",
+    "nombre": "CULTIVO DE ARROZ",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 13,
+    "codigo": "011301",
+    "nombre": "CULTIVO DE PAPAS",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 14,
+    "codigo": "011302",
+    "nombre": "CULTIVO DE CAMOTES",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 15,
+    "codigo": "011303",
+    "nombre": "CULTIVO DE OTROS TUBÉRCULOS (EXCEPTO PAPAS Y CAMOTES)",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 16,
+    "codigo": "011304",
+    "nombre": "CULTIVO DE REMOLACHA AZUCARERA",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 17,
+    "codigo": "011305",
+    "nombre": "CULTIVO DE SEMILLAS DE HORTALIZAS",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 18,
+    "codigo": "011306",
+    "nombre": "CULTIVO DE HORTALIZAS Y MELONES",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 19,
+    "codigo": "011400",
+    "nombre": "CULTIVO DE CAÑA DE AZÚCAR",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 20,
+    "codigo": "011500",
+    "nombre": "CULTIVO DE TABACO",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 21,
+    "codigo": "011600",
+    "nombre": "CULTIVO DE PLANTAS DE FIBRA",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 22,
+    "codigo": "011901",
+    "nombre": "CULTIVO DE FLORES",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 23,
+    "codigo": "011902",
+    "nombre": "CULTIVOS FORRAJEROS EN PRADERAS MEJORADAS O SEMBRADAS; CULTIVOS SUPLEMENTARIOS FORRAJEROS",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 24,
+    "codigo": "011903",
+    "nombre": "CULTIVOS DE SEMILLAS DE FLORES; CULTIVO DE SEMILLAS DE PLANTAS FORRAJERAS",
+    "industria_id": 1
+  },
+  {
+    "actividad_id": 25,
+    "codigo": "012111",
+    "nombre": "CULTIVO DE UVA DESTINADA A LA PRODUCCIÓN DE PISCO Y AGUARDIENTE",
+    "industria_id": 2
+  },
+  {
+    "actividad_id": 26,
+    "codigo": "012112",
+    "nombre": "CULTIVO DE UVA DESTINADA A LA PRODUCCIÓN DE VINO",
+    "industria_id": 2
+  },
+  {
+    "actividad_id": 27,
+    "codigo": "012120",
+    "nombre": "CULTIVO DE UVA PARA MESA",
+    "industria_id": 2
+  },
+  {
+    "actividad_id": 28,
+    "codigo": "012200",
+    "nombre": "CULTIVO DE FRUTAS TROPICALES Y SUBTROPICALES (INCLUYE EL CULTIVO DE PALTAS)",
+    "industria_id": 2
+  },
+  {
+    "actividad_id": 29,
+    "codigo": "012300",
+    "nombre": "CULTIVO DE CÍTRICOS",
+    "industria_id": 2
+  },
+  {
+    "actividad_id": 30,
+    "codigo": "012400",
+    "nombre": "CULTIVO DE FRUTAS DE PEPITA Y DE HUESO",
+    "industria_id": 2
+  },
+  {
+    "actividad_id": 31,
+    "codigo": "012501",
+    "nombre": "CULTIVO DE SEMILLAS DE FRUTAS",
+    "industria_id": 2
+  },
+  {
+    "actividad_id": 32,
+    "codigo": "012502",
+    "nombre": "CULTIVO DE OTROS FRUTOS Y NUECES DE ÁRBOLES Y ARBUSTOS",
+    "industria_id": 2
+  },
+  {
+    "actividad_id": 33,
+    "codigo": "012600",
+    "nombre": "CULTIVO DE FRUTOS OLEAGINOSOS (INCLUYE EL CULTIVO DE ACEITUNAS)",
+    "industria_id": 2
+  },
+  {
+    "actividad_id": 34,
+    "codigo": "012700",
+    "nombre": "CULTIVO DE PLANTAS CON LAS QUE SE PREPARAN BEBIDAS (INCLUYE EL CULTIVO DE CAFÉ, TÉ Y MATE)",
+    "industria_id": 2
+  },
+  {
+    "actividad_id": 35,
+    "codigo": "012801",
+    "nombre": "CULTIVO DE ESPECIAS",
+    "industria_id": 2
+  },
+  {
+    "actividad_id": 36,
+    "codigo": "012802",
+    "nombre": "CULTIVO DE PLANTAS AROMÁTICAS, MEDICINALES Y FARMACÉUTICAS",
+    "industria_id": 2
+  },
+  {
+    "actividad_id": 37,
+    "codigo": "012900",
+    "nombre": "CULTIVO DE OTRAS PLANTAS PERENNES",
+    "industria_id": 2
+  },
+  {
+    "actividad_id": 38,
+    "codigo": "013000",
+    "nombre": "CULTIVO DE PLANTAS VIVAS INCLUIDA LA PRODUCCIÓN EN VIVEROS (EXCEPTO VIVEROS FORESTALES)",
+    "industria_id": 3
+  },
+  {
+    "actividad_id": 39,
+    "codigo": "014101",
+    "nombre": "CRÍA DE GANADO BOVINO PARA LA PRODUCCIÓN LECHERA",
+    "industria_id": 4
+  },
+  {
+    "actividad_id": 40,
+    "codigo": "014102",
+    "nombre": "CRÍA DE GANADO BOVINO PARA LA PRODUCCIÓN DE CARNE O COMO GANADO REPRODUCTOR",
+    "industria_id": 4
+  },
+  {
+    "actividad_id": 41,
+    "codigo": "014200",
+    "nombre": "CRÍA DE CABALLOS Y OTROS EQUINOS",
+    "industria_id": 4
+  },
+  {
+    "actividad_id": 42,
+    "codigo": "014300",
+    "nombre": "CRÍA DE LLAMAS, ALPACAS, VICUÑAS, GUANACOS Y OTROS CAMÉLIDOS",
+    "industria_id": 4
+  },
+  {
+    "actividad_id": 43,
+    "codigo": "014410",
+    "nombre": "CRÍA DE OVEJAS (OVINOS)",
+    "industria_id": 4
+  },
+  {
+    "actividad_id": 44,
+    "codigo": "014420",
+    "nombre": "CRÍA DE CABRAS (CAPRINOS)",
+    "industria_id": 4
+  },
+  {
+    "actividad_id": 45,
+    "codigo": "014500",
+    "nombre": "CRÍA DE CERDOS",
+    "industria_id": 4
+  },
+  {
+    "actividad_id": 46,
+    "codigo": "014601",
+    "nombre": "CRÍA DE AVES DE CORRAL PARA LA PRODUCCIÓN DE CARNE",
+    "industria_id": 4
+  },
+  {
+    "actividad_id": 47,
+    "codigo": "014602",
+    "nombre": "CRÍA DE AVES DE CORRAL PARA LA PRODUCCIÓN DE HUEVOS",
+    "industria_id": 4
+  },
+  {
+    "actividad_id": 48,
+    "codigo": "014901",
+    "nombre": "APICULTURA",
+    "industria_id": 4
+  },
+  {
+    "actividad_id": 49,
+    "codigo": "014909",
+    "nombre": "CRÍA DE OTROS ANIMALES N.C.P.",
+    "industria_id": 4
+  },
+  {
+    "actividad_id": 50,
+    "codigo": "015000",
+    "nombre": "CULTIVO DE PRODUCTOS AGRÍCOLAS EN COMBINACIÓN CON LA CRÍA DE ANIMALES (EXPLOTACIÓN MIXTA)",
+    "industria_id": 5
+  },
+  {
+    "actividad_id": 51,
+    "codigo": "016100",
+    "nombre": "ACTIVIDADES DE APOYO A LA AGRICULTURA",
+    "industria_id": 6
+  },
+  {
+    "actividad_id": 52,
+    "codigo": "016200",
+    "nombre": "ACTIVIDADES DE APOYO A LA GANADERÍA",
+    "industria_id": 6
+  },
+  {
+    "actividad_id": 53,
+    "codigo": "016300",
+    "nombre": "ACTIVIDADES POSCOSECHA",
+    "industria_id": 6
+  },
+  {
+    "actividad_id": 54,
+    "codigo": "016400",
+    "nombre": "TRATAMIENTO DE SEMILLAS PARA PROPAGACIÓN",
+    "industria_id": 6
+  },
+  {
+    "actividad_id": 55,
+    "codigo": "017000",
+    "nombre": "CAZA ORDINARIA Y MEDIANTE TRAMPAS Y ACTIVIDADES DE SERVICIOS CONEXAS",
+    "industria_id": 7
+  },
+  {
+    "actividad_id": 56,
+    "codigo": "021001",
+    "nombre": "EXPLOTACIÓN DE VIVEROS FORESTALES",
+    "industria_id": 8
+  },
+  {
+    "actividad_id": 57,
+    "codigo": "021002",
+    "nombre": "SILVICULTURA Y OTRAS ACTIVIDADES FORESTALES (EXCEPTO EXPLOTACIÓN DE VIVEROS FORESTALES)",
+    "industria_id": 8
+  },
+  {
+    "actividad_id": 58,
+    "codigo": "022000",
+    "nombre": "EXTRACCIÓN DE MADERA",
+    "industria_id": 9
+  },
+  {
+    "actividad_id": 59,
+    "codigo": "023000",
+    "nombre": "RECOLECCIÓN DE PRODUCTOS FORESTALES DISTINTOS DE LA MADERA",
+    "industria_id": 10
+  },
+  {
+    "actividad_id": 60,
+    "codigo": "024001",
+    "nombre": "SERVICIOS DE FORESTACIÓN A CAMBIO DE UNA RETRIBUCIÓN O POR CONTRATA",
+    "industria_id": 11
+  },
+  {
+    "actividad_id": 61,
+    "codigo": "024002",
+    "nombre": "SERVICIOS DE CORTA DE MADERA A CAMBIO DE UNA RETRIBUCIÓN O POR CONTRATA",
+    "industria_id": 11
+  },
+  {
+    "actividad_id": 62,
+    "codigo": "024003",
+    "nombre": "SERVICIOS DE EXTINCIÓN Y PREVENCIÓN DE INCENDIOS FORESTALES",
+    "industria_id": 11
+  },
+  {
+    "actividad_id": 63,
+    "codigo": "024009",
+    "nombre": "OTROS SERVICIOS DE APOYO A LA SILVICULTURA N.C.P.",
+    "industria_id": 11
+  },
+  {
+    "actividad_id": 64,
+    "codigo": "031110",
+    "nombre": "PESCA MARÍTIMA INDUSTRIAL, EXCEPTO DE BARCOS FACTORÍA",
+    "industria_id": 12
+  },
+  {
+    "actividad_id": 65,
+    "codigo": "031120",
+    "nombre": "PESCA MARÍTIMA ARTESANAL",
+    "industria_id": 12
+  },
+  {
+    "actividad_id": 66,
+    "codigo": "031130",
+    "nombre": "RECOLECCIÓN Y EXTRACCIÓN DE PRODUCTOS MARINOS",
+    "industria_id": 12
+  },
+  {
+    "actividad_id": 67,
+    "codigo": "031140",
+    "nombre": "SERVICIOS RELACIONADOS CON LA PESCA MARÍTIMA",
+    "industria_id": 12
+  },
+  {
+    "actividad_id": 68,
+    "codigo": "031200",
+    "nombre": "PESCA DE AGUA DULCE",
+    "industria_id": 12
+  },
+  {
+    "actividad_id": 69,
+    "codigo": "032110",
+    "nombre": "CULTIVO Y CRIANZA DE PECES MARINOS",
+    "industria_id": 13
+  },
+  {
+    "actividad_id": 70,
+    "codigo": "032120",
+    "nombre": "CULTIVO, REPRODUCCIÓN Y MANEJO DE ALGAS MARINAS",
+    "industria_id": 13
+  },
+  {
+    "actividad_id": 71,
+    "codigo": "032130",
+    "nombre": "REPRODUCCIÓN Y CRÍA DE MOLUSCOS, CRUSTÁCEOS Y GUSANOS MARINOS",
+    "industria_id": 13
+  },
+  {
+    "actividad_id": 72,
+    "codigo": "032140",
+    "nombre": "SERVICIOS RELACIONADOS CON LA ACUICULTURA MARINA",
+    "industria_id": 13
+  },
+  {
+    "actividad_id": 73,
+    "codigo": "032200",
+    "nombre": "ACUICULTURA DE AGUA DULCE",
+    "industria_id": 13
+  },
+  {
+    "actividad_id": 74,
+    "codigo": "040000",
+    "nombre": "EXTRACCIÓN Y PROCESAMIENTO DE COBRE",
+    "industria_id": 14
+  },
+  {
+    "actividad_id": 75,
+    "codigo": "051000",
+    "nombre": "EXTRACCIÓN DE CARBÓN DE PIEDRA",
+    "industria_id": 15
+  },
+  {
+    "actividad_id": 76,
+    "codigo": "052000",
+    "nombre": "EXTRACCIÓN DE LIGNITO",
+    "industria_id": 16
+  },
+  {
+    "actividad_id": 77,
+    "codigo": "061000",
+    "nombre": "EXTRACCIÓN DE PETRÓLEO CRUDO",
+    "industria_id": 17
+  },
+  {
+    "actividad_id": 78,
+    "codigo": "062000",
+    "nombre": "EXTRACCIÓN DE GAS NATURAL",
+    "industria_id": 18
+  },
+  {
+    "actividad_id": 79,
+    "codigo": "071000",
+    "nombre": "EXTRACCIÓN DE MINERALES DE HIERRO",
+    "industria_id": 19
+  },
+  {
+    "actividad_id": 80,
+    "codigo": "072100",
+    "nombre": "EXTRACCIÓN DE MINERALES DE URANIO Y TORIO",
+    "industria_id": 19
+  },
+  {
+    "actividad_id": 81,
+    "codigo": "072910",
+    "nombre": "EXTRACCIÓN DE ORO Y PLATA",
+    "industria_id": 19
+  },
+  {
+    "actividad_id": 82,
+    "codigo": "072991",
+    "nombre": "EXTRACCIÓN DE ZINC Y PLOMO",
+    "industria_id": 19
+  },
+  {
+    "actividad_id": 83,
+    "codigo": "072992",
+    "nombre": "EXTRACCIÓN DE MANGANESO",
+    "industria_id": 19
+  },
+  {
+    "actividad_id": 84,
+    "codigo": "072999",
+    "nombre": "EXTRACCIÓN DE OTROS MINERALES METALÍFEROS NO FERROSOS N.C.P. (EXCEPTO ZINC, PLOMO Y MANGANESO)",
+    "industria_id": 19
+  },
+  {
+    "actividad_id": 85,
+    "codigo": "081000",
+    "nombre": "EXTRACCIÓN DE PIEDRA, ARENA Y ARCILLA",
+    "industria_id": 20
+  },
+  {
+    "actividad_id": 86,
+    "codigo": "089110",
+    "nombre": "EXTRACCIÓN Y PROCESAMIENTO DE LITIO",
+    "industria_id": 21
+  },
+  {
+    "actividad_id": 87,
+    "codigo": "089190",
+    "nombre": "EXTRACCIÓN DE MINERALES PARA LA FABRICACIÓN DE ABONOS Y PRODUCTOS QUÍMICOS N.C.P.",
+    "industria_id": 21
+  },
+  {
+    "actividad_id": 88,
+    "codigo": "089200",
+    "nombre": "EXTRACCIÓN DE TURBA",
+    "industria_id": 21
+  },
+  {
+    "actividad_id": 89,
+    "codigo": "089300",
+    "nombre": "EXTRACCIÓN DE SAL",
+    "industria_id": 21
+  },
+  {
+    "actividad_id": 90,
+    "codigo": "089900",
+    "nombre": "EXPLOTACIÓN DE OTRAS MINAS Y CANTERAS N.C.P.",
+    "industria_id": 21
+  },
+  {
+    "actividad_id": 91,
+    "codigo": "091001",
+    "nombre": "ACTIVIDADES DE APOYO PARA LA EXTRACCIÓN DE PETRÓLEO Y GAS NATURAL PRESTADOS POR EMPRESAS",
+    "industria_id": 22
+  },
+  {
+    "actividad_id": 92,
+    "codigo": "091002",
+    "nombre": "ACTIVIDADES DE APOYO PARA LA EXTRACCIÓN DE PETRÓLEO Y GAS NATURAL PRESTADOS POR PROFESIONALES",
+    "industria_id": 22
+  },
+  {
+    "actividad_id": 93,
+    "codigo": "099001",
+    "nombre": "ACTIVIDADES DE APOYO PARA LA EXPLOTACIÓN DE OTRAS MINAS Y CANTERAS PRESTADOS POR EMPRESAS",
+    "industria_id": 23
+  },
+  {
+    "actividad_id": 94,
+    "codigo": "099002",
+    "nombre": "ACTIVIDADES DE APOYO PARA LA EXPLOTACIÓN DE OTRAS MINAS Y CANTERAS PRESTADOS POR PROFESIONALES",
+    "industria_id": 23
+  },
+  {
+    "actividad_id": 95,
+    "codigo": "101011",
+    "nombre": "EXPLOTACIÓN DE MATADEROS DE BOVINOS, OVINOS, EQUINOS, CAPRINOS, PORCINOS Y CAMÉLIDOS",
+    "industria_id": 24
+  },
+  {
+    "actividad_id": 96,
+    "codigo": "101019",
+    "nombre": "EXPLOTACIÓN DE MATADEROS DE AVES Y DE OTROS TIPOS DE ANIMALES N.C.P.",
+    "industria_id": 24
+  },
+  {
+    "actividad_id": 97,
+    "codigo": "101020",
+    "nombre": "ELABORACIÓN Y CONSERVACIÓN DE CARNE Y PRODUCTOS CÁRNICOS",
+    "industria_id": 24
+  },
+  {
+    "actividad_id": 98,
+    "codigo": "102010",
+    "nombre": "PRODUCCIÓN DE HARINA DE PESCADO",
+    "industria_id": 25
+  },
+  {
+    "actividad_id": 99,
+    "codigo": "102020",
+    "nombre": "ELABORACIÓN Y CONSERVACIÓN DE SALMÓNIDOS",
+    "industria_id": 25
+  },
+  {
+    "actividad_id": 100,
+    "codigo": "102030",
+    "nombre": "ELABORACIÓN Y CONSERVACIÓN DE OTROS PESCADOS, EN PLANTAS EN TIERRA (EXCEPTO BARCOS FACTORÍA)",
+    "industria_id": 25
+  },
+  {
+    "actividad_id": 101,
+    "codigo": "102040",
+    "nombre": "ELABORACIÓN Y CONSERVACIÓN DE CRUSTÁCEOS, MOLUSCOS Y OTROS PRODUCTOS ACUÁTICOS, EN PLANTAS EN TIERRA",
+    "industria_id": 25
+  },
+  {
+    "actividad_id": 102,
+    "codigo": "102050",
+    "nombre": "ACTIVIDADES DE ELABORACIÓN Y CONSERVACIÓN DE PESCADO, REALIZADAS EN BARCOS FACTORÍA",
+    "industria_id": 25
+  },
+  {
+    "actividad_id": 103,
+    "codigo": "102060",
+    "nombre": "ELABORACIÓN Y PROCESAMIENTO DE ALGAS",
+    "industria_id": 25
+  },
+  {
+    "actividad_id": 104,
+    "codigo": "103000",
+    "nombre": "ELABORACIÓN Y CONSERVACIÓN DE FRUTAS, LEGUMBRES Y HORTALIZAS",
+    "industria_id": 26
+  },
+  {
+    "actividad_id": 105,
+    "codigo": "104000",
+    "nombre": "ELABORACIÓN DE ACEITES Y GRASAS DE ORIGEN VEGETAL Y ANIMAL (EXCEPTO ELABORACIÓN DE MANTEQUILLA)",
+    "industria_id": 27
+  },
+  {
+    "actividad_id": 106,
+    "codigo": "105000",
+    "nombre": "ELABORACIÓN DE PRODUCTOS LÁCTEOS",
+    "industria_id": 28
+  },
+  {
+    "actividad_id": 107,
+    "codigo": "106101",
+    "nombre": "MOLIENDA DE TRIGO: PRODUCCIÓN DE HARINA, SÉMOLA Y GRÁNULOS",
+    "industria_id": 29
+  },
+  {
+    "actividad_id": 108,
+    "codigo": "106102",
+    "nombre": "MOLIENDA DE ARROZ; PRODUCCIÓN DE HARINA DE ARROZ",
+    "industria_id": 29
+  },
+  {
+    "actividad_id": 109,
+    "codigo": "106109",
+    "nombre": "ELABORACIÓN DE OTROS PRODUCTOS DE MOLINERÍA N.C.P.",
+    "industria_id": 29
+  },
+  {
+    "actividad_id": 110,
+    "codigo": "106200",
+    "nombre": "ELABORACIÓN DE ALMIDONES Y PRODUCTOS DERIVADOS DEL ALMIDÓN",
+    "industria_id": 29
+  },
+  {
+    "actividad_id": 111,
+    "codigo": "107100",
+    "nombre": "ELABORACIÓN DE PRODUCTOS DE PANADERÍA Y PASTELERÍA",
+    "industria_id": 30
+  },
+  {
+    "actividad_id": 112,
+    "codigo": "107200",
+    "nombre": "ELABORACIÓN DE AZÚCAR",
+    "industria_id": 30
+  },
+  {
+    "actividad_id": 113,
+    "codigo": "107300",
+    "nombre": "ELABORACIÓN DE CACAO, CHOCOLATE Y DE PRODUCTOS DE CONFITERÍA",
+    "industria_id": 30
+  },
+  {
+    "actividad_id": 114,
+    "codigo": "107400",
+    "nombre": "ELABORACIÓN DE MACARRONES, FIDEOS, ALCUZCUZ Y PRODUCTOS FARINÁCEOS SIMILARES",
+    "industria_id": 30
+  },
+  {
+    "actividad_id": 115,
+    "codigo": "107500",
+    "nombre": "ELABORACIÓN DE COMIDAS Y PLATOS PREPARADOS ENVASADOS, ROTULADOS Y CON INFORMACIÓN NUTRICIONAL",
+    "industria_id": 30
+  },
+  {
+    "actividad_id": 116,
+    "codigo": "107901",
+    "nombre": "ELABORACIÓN DE TÉ, CAFÉ, MATE E INFUSIONES DE HIERBAS",
+    "industria_id": 30
+  },
+  {
+    "actividad_id": 117,
+    "codigo": "107902",
+    "nombre": "ELABORACIÓN DE LEVADURAS NATURALES O ARTIFICIALES",
+    "industria_id": 30
+  },
+  {
+    "actividad_id": 118,
+    "codigo": "107903",
+    "nombre": "ELABORACIÓN DE VINAGRES, MOSTAZAS, MAYONESAS Y CONDIMENTOS EN GENERAL",
+    "industria_id": 30
+  },
+  {
+    "actividad_id": 119,
+    "codigo": "107909",
+    "nombre": "ELABORACIÓN DE OTROS PRODUCTOS ALIMENTICIOS N.C.P.",
+    "industria_id": 30
+  },
+  {
+    "actividad_id": 120,
+    "codigo": "108000",
+    "nombre": "ELABORACIÓN DE PIENSOS PREPARADOS PARA ANIMALES",
+    "industria_id": 31
+  },
+  {
+    "actividad_id": 121,
+    "codigo": "110110",
+    "nombre": "ELABORACIÓN DE PISCO (INDUSTRIAS PISQUERAS)",
+    "industria_id": 32
+  },
+  {
+    "actividad_id": 122,
+    "codigo": "110120",
+    "nombre": "DESTILACIÓN, RECTIFICACIÓN Y MEZCLAS DE BEBIDAS ALCOHÓLICAS; EXCEPTO PISCO",
+    "industria_id": 32
+  },
+  {
+    "actividad_id": 123,
+    "codigo": "110200",
+    "nombre": "ELABORACIÓN DE VINOS",
+    "industria_id": 32
+  },
+  {
+    "actividad_id": 124,
+    "codigo": "110300",
+    "nombre": "ELABORACIÓN DE BEBIDAS MALTEADAS Y DE MALTA",
+    "industria_id": 32
+  },
+  {
+    "actividad_id": 125,
+    "codigo": "110401",
+    "nombre": "ELABORACIÓN DE BEBIDAS NO ALCOHÓLICAS",
+    "industria_id": 32
+  },
+  {
+    "actividad_id": 126,
+    "codigo": "110402",
+    "nombre": "PRODUCCIÓN DE AGUAS MINERALES Y OTRAS AGUAS EMBOTELLADAS",
+    "industria_id": 32
+  },
+  {
+    "actividad_id": 127,
+    "codigo": "120001",
+    "nombre": "ELABORACIÓN DE CIGARROS Y CIGARRILLOS",
+    "industria_id": 33
+  },
+  {
+    "actividad_id": 128,
+    "codigo": "120009",
+    "nombre": "ELABORACIÓN DE OTROS PRODUCTOS DE TABACO N.C.P.",
+    "industria_id": 33
+  },
+  {
+    "actividad_id": 129,
+    "codigo": "131100",
+    "nombre": "PREPARACIÓN E HILATURA DE FIBRAS TEXTILES",
+    "industria_id": 34
+  },
+  {
+    "actividad_id": 130,
+    "codigo": "131200",
+    "nombre": "TEJEDURA DE PRODUCTOS TEXTILES",
+    "industria_id": 34
+  },
+  {
+    "actividad_id": 131,
+    "codigo": "131300",
+    "nombre": "ACABADO DE PRODUCTOS TEXTILES",
+    "industria_id": 34
+  },
+  {
+    "actividad_id": 132,
+    "codigo": "139100",
+    "nombre": "FABRICACIÓN DE TEJIDOS DE PUNTO Y GANCHILLO",
+    "industria_id": 35
+  },
+  {
+    "actividad_id": 133,
+    "codigo": "139200",
+    "nombre": "FABRICACIÓN DE ARTÍCULOS CONFECCIONADOS DE MATERIALES TEXTILES, EXCEPTO PRENDAS DE VESTIR",
+    "industria_id": 35
+  },
+  {
+    "actividad_id": 134,
+    "codigo": "139300",
+    "nombre": "FABRICACIÓN DE TAPICES Y ALFOMBRAS",
+    "industria_id": 35
+  },
+  {
+    "actividad_id": 135,
+    "codigo": "139400",
+    "nombre": "FABRICACIÓN DE CUERDAS, CORDELES, BRAMANTES Y REDES",
+    "industria_id": 35
+  },
+  {
+    "actividad_id": 136,
+    "codigo": "139900",
+    "nombre": "FABRICACIÓN DE OTROS PRODUCTOS TEXTILES N.C.P.",
+    "industria_id": 35
+  },
+  {
+    "actividad_id": 137,
+    "codigo": "141001",
+    "nombre": "FABRICACIÓN DE PRENDAS DE VESTIR DE MATERIALES TEXTILES Y SIMILARES",
+    "industria_id": 36
+  },
+  {
+    "actividad_id": 138,
+    "codigo": "141002",
+    "nombre": "FABRICACIÓN DE PRENDAS DE VESTIR DE CUERO NATURAL O ARTIFICIAL",
+    "industria_id": 36
+  },
+  {
+    "actividad_id": 139,
+    "codigo": "141003",
+    "nombre": "FABRICACIÓN DE ACCESORIOS DE VESTIR",
+    "industria_id": 36
+  },
+  {
+    "actividad_id": 140,
+    "codigo": "141004",
+    "nombre": "FABRICACIÓN DE ROPA DE TRABAJO",
+    "industria_id": 36
+  },
+  {
+    "actividad_id": 141,
+    "codigo": "142000",
+    "nombre": "FABRICACIÓN DE ARTÍCULOS DE PIEL",
+    "industria_id": 37
+  },
+  {
+    "actividad_id": 142,
+    "codigo": "143000",
+    "nombre": "FABRICACIÓN DE ARTÍCULOS DE PUNTO Y GANCHILLO",
+    "industria_id": 38
+  },
+  {
+    "actividad_id": 143,
+    "codigo": "151100",
+    "nombre": "CURTIDO Y ADOBO DE CUEROS; ADOBO Y TEÑIDO DE PIELES",
+    "industria_id": 39
+  },
+  {
+    "actividad_id": 144,
+    "codigo": "151200",
+    "nombre": "FABRICACIÓN DE MALETAS, BOLSOS Y ARTÍCULOS SIMILARES, ARTÍCULOS DE TALABARTERÍA Y GUARNICIONERÍA",
+    "industria_id": 39
+  },
+  {
+    "actividad_id": 145,
+    "codigo": "152000",
+    "nombre": "FABRICACIÓN DE CALZADO",
+    "industria_id": 40
+  },
+  {
+    "actividad_id": 146,
+    "codigo": "161000",
+    "nombre": "ASERRADO Y ACEPILLADURA DE MADERA",
+    "industria_id": 41
+  },
+  {
+    "actividad_id": 147,
+    "codigo": "162100",
+    "nombre": "FABRICACIÓN DE HOJAS DE MADERA PARA ENCHAPADO Y TABLEROS A BASE DE MADERA",
+    "industria_id": 42
+  },
+  {
+    "actividad_id": 148,
+    "codigo": "162200",
+    "nombre": "FABRICACIÓN DE PARTES Y PIEZAS DE CARPINTERÍA PARA EDIFICIOS Y CONSTRUCCIONES",
+    "industria_id": 42
+  },
+  {
+    "actividad_id": 149,
+    "codigo": "162300",
+    "nombre": "FABRICACIÓN DE RECIPIENTES DE MADERA",
+    "industria_id": 42
+  },
+  {
+    "actividad_id": 150,
+    "codigo": "162900",
+    "nombre": "FABRICACIÓN DE OTROS PRODUCTOS DE MADERA, DE ARTÍCULOS DE CORCHO, PAJA Y MATERIALES TRENZABLES",
+    "industria_id": 42
+  },
+  {
+    "actividad_id": 151,
+    "codigo": "170110",
+    "nombre": "FABRICACIÓN DE CELULOSA Y OTRAS PASTAS DE MADERA",
+    "industria_id": 43
+  },
+  {
+    "actividad_id": 152,
+    "codigo": "170190",
+    "nombre": "FABRICACIÓN DE PAPEL Y CARTÓN PARA SU POSTERIOR USO INDUSTRIAL N.C.P.",
+    "industria_id": 43
+  },
+  {
+    "actividad_id": 153,
+    "codigo": "170200",
+    "nombre": "FABRICACIÓN DE PAPEL Y CARTÓN ONDULADO Y DE ENVASES DE PAPEL Y CARTÓN",
+    "industria_id": 43
+  },
+  {
+    "actividad_id": 154,
+    "codigo": "170900",
+    "nombre": "FABRICACIÓN DE OTROS ARTÍCULOS DE PAPEL Y CARTÓN",
+    "industria_id": 43
+  },
+  {
+    "actividad_id": 155,
+    "codigo": "181101",
+    "nombre": "IMPRESIÓN DE LIBROS",
+    "industria_id": 44
+  },
+  {
+    "actividad_id": 156,
+    "codigo": "181109",
+    "nombre": "OTRAS ACTIVIDADES DE IMPRESIÓN N.C.P.",
+    "industria_id": 44
+  },
+  {
+    "actividad_id": 157,
+    "codigo": "181200",
+    "nombre": "ACTIVIDADES DE SERVICIOS RELACIONADAS CON LA IMPRESIÓN",
+    "industria_id": 44
+  },
+  {
+    "actividad_id": 158,
+    "codigo": "182000",
+    "nombre": "REPRODUCCIÓN DE GRABACIONES",
+    "industria_id": 45
+  },
+  {
+    "actividad_id": 159,
+    "codigo": "191000",
+    "nombre": "FABRICACIÓN DE PRODUCTOS DE HORNOS DE COQUE",
+    "industria_id": 46
+  },
+  {
+    "actividad_id": 160,
+    "codigo": "192000",
+    "nombre": "FABRICACIÓN DE PRODUCTOS DE LA REFINACIÓN DEL PETRÓLEO",
+    "industria_id": 47
+  },
+  {
+    "actividad_id": 161,
+    "codigo": "201101",
+    "nombre": "FABRICACIÓN DE CARBÓN VEGETAL (EXCEPTO ACTIVADO); FABRICACIÓN DE BRIQUETAS DE CARBÓN VEGETAL",
+    "industria_id": 48
+  },
+  {
+    "actividad_id": 162,
+    "codigo": "201109",
+    "nombre": "FABRICACIÓN DE OTRAS SUSTANCIAS QUÍMICAS BÁSICAS N.C.P.",
+    "industria_id": 48
+  },
+  {
+    "actividad_id": 163,
+    "codigo": "201200",
+    "nombre": "FABRICACIÓN DE ABONOS Y COMPUESTOS DE NITRÓGENO",
+    "industria_id": 48
+  },
+  {
+    "actividad_id": 164,
+    "codigo": "201300",
+    "nombre": "FABRICACIÓN DE PLÁSTICOS Y CAUCHO SINTÉTICO EN FORMAS PRIMARIAS",
+    "industria_id": 48
+  },
+  {
+    "actividad_id": 165,
+    "codigo": "202100",
+    "nombre": "FABRICACIÓN DE PLAGUICIDAS Y OTROS PRODUCTOS QUÍMICOS DE USO AGROPECUARIO",
+    "industria_id": 49
+  },
+  {
+    "actividad_id": 166,
+    "codigo": "202200",
+    "nombre": "FABRICACIÓN DE PINTURAS, BARNICES Y PRODUCTOS DE REVESTIMIENTO, TINTAS DE IMPRENTA Y MASILLAS",
+    "industria_id": 49
+  },
+  {
+    "actividad_id": 167,
+    "codigo": "202300",
+    "nombre": "FABRICACIÓN DE JABONES Y DETERGENTES, PREPARADOS PARA LIMPIAR, PERFUMES Y PREPARADOS DE TOCADOR",
+    "industria_id": 49
+  },
+  {
+    "actividad_id": 168,
+    "codigo": "202901",
+    "nombre": "FABRICACIÓN DE EXPLOSIVOS Y PRODUCTOS PIROTÉCNICOS",
+    "industria_id": 49
+  },
+  {
+    "actividad_id": 169,
+    "codigo": "202909",
+    "nombre": "FABRICACIÓN DE OTROS PRODUCTOS QUÍMICOS N.C.P.",
+    "industria_id": 49
+  },
+  {
+    "actividad_id": 170,
+    "codigo": "203000",
+    "nombre": "FABRICACIÓN DE FIBRAS ARTIFICIALES",
+    "industria_id": 50
+  },
+  {
+    "actividad_id": 171,
+    "codigo": "210000",
+    "nombre": "FABRICACIÓN DE PRODUCTOS FARMACÉUTICOS, SUSTANCIAS QUÍMICAS MEDICINALES Y PRODUCTOS BOTÁNICOS",
+    "industria_id": 51
+  },
+  {
+    "actividad_id": 172,
+    "codigo": "221100",
+    "nombre": "FABRICACIÓN DE CUBIERTAS Y CÁMARAS DE CAUCHO; RECAUCHUTADO Y RENOVACIÓN DE CUBIERTAS DE CAUCHO",
+    "industria_id": 52
+  },
+  {
+    "actividad_id": 173,
+    "codigo": "221900",
+    "nombre": "FABRICACIÓN DE OTROS PRODUCTOS DE CAUCHO",
+    "industria_id": 52
+  },
+  {
+    "actividad_id": 174,
+    "codigo": "222000",
+    "nombre": "FABRICACIÓN DE PRODUCTOS DE PLÁSTICO",
+    "industria_id": 53
+  },
+  {
+    "actividad_id": 175,
+    "codigo": "231001",
+    "nombre": "FABRICACIÓN DE VIDRIO PLANO",
+    "industria_id": 54
+  },
+  {
+    "actividad_id": 176,
+    "codigo": "231002",
+    "nombre": "FABRICACIÓN DE VIDRIO HUECO",
+    "industria_id": 54
+  },
+  {
+    "actividad_id": 177,
+    "codigo": "231003",
+    "nombre": "FABRICACIÓN DE FIBRAS DE VIDRIO",
+    "industria_id": 54
+  },
+  {
+    "actividad_id": 178,
+    "codigo": "231009",
+    "nombre": "FABRICACIÓN DE PRODUCTOS DE VIDRIO N.C.P.",
+    "industria_id": 54
+  },
+  {
+    "actividad_id": 179,
+    "codigo": "239100",
+    "nombre": "FABRICACIÓN DE PRODUCTOS REFRACTARIOS",
+    "industria_id": 55
+  },
+  {
+    "actividad_id": 180,
+    "codigo": "239200",
+    "nombre": "FABRICACIÓN DE MATERIALES DE CONSTRUCCIÓN DE ARCILLA",
+    "industria_id": 55
+  },
+  {
+    "actividad_id": 181,
+    "codigo": "239300",
+    "nombre": "FABRICACIÓN DE OTROS PRODUCTOS DE PORCELANA Y DE CERÁMICA",
+    "industria_id": 55
+  },
+  {
+    "actividad_id": 182,
+    "codigo": "239400",
+    "nombre": "FABRICACIÓN DE CEMENTO, CAL Y YESO",
+    "industria_id": 55
+  },
+  {
+    "actividad_id": 183,
+    "codigo": "239500",
+    "nombre": "FABRICACIÓN DE ARTÍCULOS DE HORMIGÓN, CEMENTO Y YESO",
+    "industria_id": 55
+  },
+  {
+    "actividad_id": 184,
+    "codigo": "239600",
+    "nombre": "CORTE, TALLA Y ACABADO DE LA PIEDRA",
+    "industria_id": 55
+  },
+  {
+    "actividad_id": 185,
+    "codigo": "239900",
+    "nombre": "FABRICACIÓN DE OTROS PRODUCTOS MINERALES NO METÁLICOS N.C.P.",
+    "industria_id": 55
+  },
+  {
+    "actividad_id": 186,
+    "codigo": "241000",
+    "nombre": "INDUSTRIAS BÁSICAS DE HIERRO Y ACERO",
+    "industria_id": 56
+  },
+  {
+    "actividad_id": 187,
+    "codigo": "242001",
+    "nombre": "FABRICACIÓN DE PRODUCTOS PRIMARIOS DE COBRE",
+    "industria_id": 57
+  },
+  {
+    "actividad_id": 188,
+    "codigo": "242002",
+    "nombre": "FABRICACIÓN DE PRODUCTOS PRIMARIOS DE ALUMINIO",
+    "industria_id": 57
+  },
+  {
+    "actividad_id": 189,
+    "codigo": "242009",
+    "nombre": "FABRICACIÓN DE PRODUCTOS PRIMARIOS DE METALES PRECIOSOS Y DE OTROS METALES NO FERROSOS N.C.P.",
+    "industria_id": 57
+  },
+  {
+    "actividad_id": 190,
+    "codigo": "243100",
+    "nombre": "FUNDICIÓN DE HIERRO Y ACERO",
+    "industria_id": 58
+  },
+  {
+    "actividad_id": 191,
+    "codigo": "243200",
+    "nombre": "FUNDICIÓN DE METALES NO FERROSOS",
+    "industria_id": 58
+  },
+  {
+    "actividad_id": 192,
+    "codigo": "251100",
+    "nombre": "FABRICACIÓN DE PRODUCTOS METÁLICOS PARA USO ESTRUCTURAL",
+    "industria_id": 59
+  },
+  {
+    "actividad_id": 193,
+    "codigo": "251201",
+    "nombre": "FABRICACIÓN DE RECIPIENTES DE METAL PARA GASES COMPRIMIDOS O LICUADOS",
+    "industria_id": 59
+  },
+  {
+    "actividad_id": 194,
+    "codigo": "251209",
+    "nombre": "FABRICACIÓN DE TANQUES, DEPÓSITOS Y RECIPIENTES DE METAL N.C.P.",
+    "industria_id": 59
+  },
+  {
+    "actividad_id": 195,
+    "codigo": "251300",
+    "nombre": "FABRICACIÓN DE GENERADORES DE VAPOR, EXCEPTO CALDERAS DE AGUA CALIENTE PARA CALEFACCIÓN CENTRAL",
+    "industria_id": 59
+  },
+  {
+    "actividad_id": 196,
+    "codigo": "252000",
+    "nombre": "FABRICACIÓN DE ARMAS Y MUNICIONES",
+    "industria_id": 60
+  },
+  {
+    "actividad_id": 197,
+    "codigo": "259100",
+    "nombre": "FORJA, PRENSADO, ESTAMPADO Y LAMINADO DE METALES; PULVIMETALURGIA",
+    "industria_id": 61
+  },
+  {
+    "actividad_id": 198,
+    "codigo": "259200",
+    "nombre": "TRATAMIENTO Y REVESTIMIENTO DE METALES; MAQUINADO",
+    "industria_id": 61
+  },
+  {
+    "actividad_id": 199,
+    "codigo": "259300",
+    "nombre": "FABRICACIÓN DE ARTÍCULOS DE CUCHILLERÍA, HERRAMIENTAS DE MANO Y ARTÍCULOS DE FERRETERÍA",
+    "industria_id": 61
+  },
+  {
+    "actividad_id": 200,
+    "codigo": "259900",
+    "nombre": "FABRICACIÓN DE OTROS PRODUCTOS ELABORADOS DE METAL N.C.P.",
+    "industria_id": 61
+  },
+  {
+    "actividad_id": 201,
+    "codigo": "261000",
+    "nombre": "FABRICACIÓN DE COMPONENTES Y TABLEROS ELECTRÓNICOS",
+    "industria_id": 62
+  },
+  {
+    "actividad_id": 202,
+    "codigo": "262000",
+    "nombre": "FABRICACIÓN DE COMPUTADORES Y EQUIPO PERIFÉRICO",
+    "industria_id": 63
+  },
+  {
+    "actividad_id": 203,
+    "codigo": "263000",
+    "nombre": "FABRICACIÓN DE EQUIPO DE COMUNICACIONES",
+    "industria_id": 64
+  },
+  {
+    "actividad_id": 204,
+    "codigo": "264000",
+    "nombre": "FABRICACIÓN DE APARATOS ELECTRÓNICOS DE CONSUMO",
+    "industria_id": 65
+  },
+  {
+    "actividad_id": 205,
+    "codigo": "265100",
+    "nombre": "FABRICACIÓN DE EQUIPO DE MEDICIÓN, PRUEBA, NAVEGACIÓN Y CONTROL",
+    "industria_id": 66
+  },
+  {
+    "actividad_id": 206,
+    "codigo": "265200",
+    "nombre": "FABRICACIÓN DE RELOJES",
+    "industria_id": 66
+  },
+  {
+    "actividad_id": 207,
+    "codigo": "266000",
+    "nombre": "FABRICACIÓN DE EQUIPO DE IRRADIACIÓN Y EQUIPO ELECTRÓNICO DE USO MÉDICO Y TERAPÉUTICO",
+    "industria_id": 67
+  },
+  {
+    "actividad_id": 208,
+    "codigo": "267000",
+    "nombre": "FABRICACIÓN DE INSTRUMENTOS ÓPTICOS Y EQUIPO FOTOGRÁFICO",
+    "industria_id": 68
+  },
+  {
+    "actividad_id": 209,
+    "codigo": "268000",
+    "nombre": "FABRICACIÓN DE SOPORTES MAGNÉTICOS Y ÓPTICOS",
+    "industria_id": 69
+  },
+  {
+    "actividad_id": 210,
+    "codigo": "271000",
+    "nombre": "FABRICACIÓN DE MOTORES, GENERADORES Y TRANSFORMADORES ELÉCTRICOS, APARATOS DE DISTRIBUCIÓN Y CONTROL",
+    "industria_id": 70
+  },
+  {
+    "actividad_id": 211,
+    "codigo": "272000",
+    "nombre": "FABRICACIÓN DE PILAS, BATERÍAS Y ACUMULADORES",
+    "industria_id": 71
+  },
+  {
+    "actividad_id": 212,
+    "codigo": "273100",
+    "nombre": "FABRICACIÓN DE CABLES DE FIBRA ÓPTICA",
+    "industria_id": 72
+  },
+  {
+    "actividad_id": 213,
+    "codigo": "273200",
+    "nombre": "FABRICACIÓN DE OTROS HILOS Y CABLES ELÉCTRICOS",
+    "industria_id": 72
+  },
+  {
+    "actividad_id": 214,
+    "codigo": "273300",
+    "nombre": "FABRICACIÓN DE DISPOSITIVOS DE CABLEADO",
+    "industria_id": 72
+  },
+  {
+    "actividad_id": 215,
+    "codigo": "274000",
+    "nombre": "FABRICACIÓN DE EQUIPO ELÉCTRICO DE ILUMINACIÓN",
+    "industria_id": 73
+  },
+  {
+    "actividad_id": 216,
+    "codigo": "275000",
+    "nombre": "FABRICACIÓN DE APARATOS DE USO DOMÉSTICO",
+    "industria_id": 74
+  },
+  {
+    "actividad_id": 217,
+    "codigo": "279000",
+    "nombre": "FABRICACIÓN DE OTROS TIPOS DE EQUIPO ELÉCTRICO",
+    "industria_id": 75
+  },
+  {
+    "actividad_id": 218,
+    "codigo": "281100",
+    "nombre": "FABRICACIÓN DE MOTORES Y TURBINAS, EXCEPTO PARA AERONAVES, VEHÍCULOS AUTOMOTORES Y MOTOCICLETAS",
+    "industria_id": 76
+  },
+  {
+    "actividad_id": 219,
+    "codigo": "281200",
+    "nombre": "FABRICACIÓN DE EQUIPO DE PROPULSIÓN DE FLUIDOS",
+    "industria_id": 76
+  },
+  {
+    "actividad_id": 220,
+    "codigo": "281300",
+    "nombre": "FABRICACIÓN DE OTRAS BOMBAS, COMPRESORES, GRIFOS Y VÁLVULAS",
+    "industria_id": 76
+  },
+  {
+    "actividad_id": 221,
+    "codigo": "281400",
+    "nombre": "FABRICACIÓN DE COJINETES, ENGRANAJES, TRENES DE ENGRANAJES Y PIEZAS DE TRANSMISIÓN",
+    "industria_id": 76
+  },
+  {
+    "actividad_id": 222,
+    "codigo": "281500",
+    "nombre": "FABRICACIÓN DE HORNOS, CALDERAS Y QUEMADORES",
+    "industria_id": 76
+  },
+  {
+    "actividad_id": 223,
+    "codigo": "281600",
+    "nombre": "FABRICACIÓN DE EQUIPO DE ELEVACIÓN Y MANIPULACIÓN",
+    "industria_id": 76
+  },
+  {
+    "actividad_id": 224,
+    "codigo": "281700",
+    "nombre": "FABRICACIÓN DE MAQUINARIA Y EQUIPO DE OFICINA (EXCEPTO COMPUTADORES Y EQUIPO PERIFÉRICO)",
+    "industria_id": 76
+  },
+  {
+    "actividad_id": 225,
+    "codigo": "281800",
+    "nombre": "FABRICACIÓN DE HERRAMIENTAS DE MANO MOTORIZADAS",
+    "industria_id": 76
+  },
+  {
+    "actividad_id": 226,
+    "codigo": "281900",
+    "nombre": "FABRICACIÓN DE OTROS TIPOS DE MAQUINARIA DE USO GENERAL",
+    "industria_id": 76
+  },
+  {
+    "actividad_id": 227,
+    "codigo": "282100",
+    "nombre": "FABRICACIÓN DE MAQUINARIA AGROPECUARIA Y FORESTAL",
+    "industria_id": 77
+  },
+  {
+    "actividad_id": 228,
+    "codigo": "282200",
+    "nombre": "FABRICACIÓN DE MAQUINARIA PARA LA CONFORMACIÓN DE METALES Y DE MÁQUINAS HERRAMIENTA",
+    "industria_id": 77
+  },
+  {
+    "actividad_id": 229,
+    "codigo": "282300",
+    "nombre": "FABRICACIÓN DE MAQUINARIA METALÚRGICA",
+    "industria_id": 77
+  },
+  {
+    "actividad_id": 230,
+    "codigo": "282400",
+    "nombre": "FABRICACIÓN DE MAQUINARIA PARA LA EXPLOTACIÓN DE MINAS Y CANTERAS Y PARA OBRAS DE CONSTRUCCIÓN",
+    "industria_id": 77
+  },
+  {
+    "actividad_id": 231,
+    "codigo": "282500",
+    "nombre": "FABRICACIÓN DE MAQUINARIA PARA LA ELABORACIÓN DE ALIMENTOS, BEBIDAS Y TABACO",
+    "industria_id": 77
+  },
+  {
+    "actividad_id": 232,
+    "codigo": "282600",
+    "nombre": "FABRICACIÓN DE MAQUINARIA PARA LA ELABORACIÓN DE PRODUCTOS TEXTILES, PRENDAS DE VESTIR Y CUEROS",
+    "industria_id": 77
+  },
+  {
+    "actividad_id": 233,
+    "codigo": "282900",
+    "nombre": "FABRICACIÓN DE OTROS TIPOS DE MAQUINARIA DE USO ESPECIAL",
+    "industria_id": 77
+  },
+  {
+    "actividad_id": 234,
+    "codigo": "291000",
+    "nombre": "FABRICACIÓN DE VEHÍCULOS AUTOMOTORES",
+    "industria_id": 78
+  },
+  {
+    "actividad_id": 235,
+    "codigo": "292000",
+    "nombre": "FABRICACIÓN DE CARROCERÍAS PARA VEHÍCULOS AUTOMOTORES; FABRICACIÓN DE REMOLQUES Y SEMIRREMOLQUES",
+    "industria_id": 79
+  },
+  {
+    "actividad_id": 236,
+    "codigo": "293000",
+    "nombre": "FABRICACIÓN DE PARTES, PIEZAS Y ACCESORIOS PARA VEHÍCULOS AUTOMOTORES",
+    "industria_id": 80
+  },
+  {
+    "actividad_id": 237,
+    "codigo": "301100",
+    "nombre": "CONSTRUCCIÓN DE BUQUES, EMBARCACIONES MENORES Y ESTRUCTURAS FLOTANTES",
+    "industria_id": 81
+  },
+  {
+    "actividad_id": 238,
+    "codigo": "301200",
+    "nombre": "CONSTRUCCIÓN DE EMBARCACIONES DE RECREO Y DE DEPORTE",
+    "industria_id": 81
+  },
+  {
+    "actividad_id": 239,
+    "codigo": "302000",
+    "nombre": "FABRICACIÓN DE LOCOMOTORAS Y MATERIAL RODANTE",
+    "industria_id": 82
+  },
+  {
+    "actividad_id": 240,
+    "codigo": "303000",
+    "nombre": "FABRICACIÓN DE AERONAVES, NAVES ESPACIALES Y MAQUINARIA CONEXA",
+    "industria_id": 83
+  },
+  {
+    "actividad_id": 241,
+    "codigo": "304000",
+    "nombre": "FABRICACIÓN DE VEHÍCULOS MILITARES DE COMBATE",
+    "industria_id": 84
+  },
+  {
+    "actividad_id": 242,
+    "codigo": "309100",
+    "nombre": "FABRICACIÓN DE MOTOCICLETAS",
+    "industria_id": 85
+  },
+  {
+    "actividad_id": 243,
+    "codigo": "309200",
+    "nombre": "FABRICACIÓN DE BICICLETAS Y DE SILLAS DE RUEDAS",
+    "industria_id": 85
+  },
+  {
+    "actividad_id": 244,
+    "codigo": "309900",
+    "nombre": "FABRICACIÓN DE OTROS TIPOS DE EQUIPO DE TRANSPORTE N.C.P.",
+    "industria_id": 85
+  },
+  {
+    "actividad_id": 245,
+    "codigo": "310001",
+    "nombre": "FABRICACIÓN DE MUEBLES PRINCIPALMENTE DE MADERA",
+    "industria_id": 86
+  },
+  {
+    "actividad_id": 246,
+    "codigo": "310009",
+    "nombre": "FABRICACIÓN DE COLCHONES; FABRICACIÓN DE OTROS MUEBLES N.C.P.",
+    "industria_id": 86
+  },
+  {
+    "actividad_id": 247,
+    "codigo": "321100",
+    "nombre": "FABRICACIÓN DE JOYAS Y ARTÍCULOS CONEXOS",
+    "industria_id": 87
+  },
+  {
+    "actividad_id": 248,
+    "codigo": "321200",
+    "nombre": "FABRICACIÓN DE BISUTERÍA Y ARTÍCULOS CONEXOS",
+    "industria_id": 87
+  },
+  {
+    "actividad_id": 249,
+    "codigo": "322000",
+    "nombre": "FABRICACIÓN DE INSTRUMENTOS MUSICALES",
+    "industria_id": 88
+  },
+  {
+    "actividad_id": 250,
+    "codigo": "323000",
+    "nombre": "FABRICACIÓN DE ARTÍCULOS DE DEPORTE",
+    "industria_id": 89
+  },
+  {
+    "actividad_id": 251,
+    "codigo": "324000",
+    "nombre": "FABRICACIÓN DE JUEGOS Y JUGUETES",
+    "industria_id": 90
+  },
+  {
+    "actividad_id": 252,
+    "codigo": "325001",
+    "nombre": "ACTIVIDADES DE LABORATORIOS DENTALES",
+    "industria_id": 91
+  },
+  {
+    "actividad_id": 253,
+    "codigo": "325009",
+    "nombre": "FABRICACIÓN DE INSTRUMENTOS Y MATERIALES MÉDICOS, OFTALMOLÓGICOS Y ODONTOLÓGICOS N.C.P.",
+    "industria_id": 91
+  },
+  {
+    "actividad_id": 254,
+    "codigo": "329000",
+    "nombre": "OTRAS INDUSTRIAS MANUFACTURERAS N.C.P.",
+    "industria_id": 92
+  },
+  {
+    "actividad_id": 255,
+    "codigo": "331100",
+    "nombre": "REPARACIÓN DE PRODUCTOS ELABORADOS DE METAL",
+    "industria_id": 93
+  },
+  {
+    "actividad_id": 256,
+    "codigo": "331201",
+    "nombre": "REPARACIÓN DE MAQUINARIA AGROPECUARIA Y FORESTAL",
+    "industria_id": 93
+  },
+  {
+    "actividad_id": 257,
+    "codigo": "331202",
+    "nombre": "REPARACIÓN DE MAQUINARIA METALÚRGICA, PARA LA MINERÍA, EXTRACCIÓN DE PETRÓLEO Y PARA LA CONSTRUCCIÓN",
+    "industria_id": 93
+  },
+  {
+    "actividad_id": 258,
+    "codigo": "331203",
+    "nombre": "REPARACIÓN DE MAQUINARIA PARA LA ELABORACIÓN DE ALIMENTOS, BEBIDAS Y TABACO",
+    "industria_id": 93
+  },
+  {
+    "actividad_id": 259,
+    "codigo": "331204",
+    "nombre": "REPARACIÓN DE MAQUINARIA PARA PRODUCIR TEXTILES, PRENDAS DE VESTIR, ARTÍCULOS DE CUERO Y CALZADO",
+    "industria_id": 93
+  },
+  {
+    "actividad_id": 260,
+    "codigo": "331209",
+    "nombre": "REPARACIÓN DE OTRO TIPO DE MAQUINARIA Y EQUIPOS INDUSTRIALES N.C.P.",
+    "industria_id": 93
+  },
+  {
+    "actividad_id": 261,
+    "codigo": "331301",
+    "nombre": "REPARACIÓN DE EQUIPO DE MEDICIÓN, PRUEBA, NAVEGACIÓN Y CONTROL",
+    "industria_id": 93
+  },
+  {
+    "actividad_id": 262,
+    "codigo": "331309",
+    "nombre": "REPARACIÓN DE OTROS EQUIPOS ELECTRÓNICOS Y ÓPTICOS N.C.P.",
+    "industria_id": 93
+  },
+  {
+    "actividad_id": 263,
+    "codigo": "331400",
+    "nombre": "REPARACIÓN DE EQUIPO ELÉCTRICO (EXCEPTO REPARACIÓN DE EQUIPO Y ENSERES DOMÉSTICOS)",
+    "industria_id": 93
+  },
+  {
+    "actividad_id": 264,
+    "codigo": "331501",
+    "nombre": "REPARACIÓN DE BUQUES, EMBARCACIONES MENORES Y ESTRUCTURAS FLOTANTES",
+    "industria_id": 93
+  },
+  {
+    "actividad_id": 265,
+    "codigo": "331502",
+    "nombre": "REPARACIÓN DE AERONAVES Y NAVES ESPACIALES",
+    "industria_id": 93
+  },
+  {
+    "actividad_id": 266,
+    "codigo": "331509",
+    "nombre": "REPARACIÓN DE OTROS EQUIPOS DE TRANSPORTE N.C.P., EXCEPTO VEHÍCULOS AUTOMOTORES",
+    "industria_id": 93
+  },
+  {
+    "actividad_id": 267,
+    "codigo": "331900",
+    "nombre": "REPARACIÓN DE OTROS TIPOS DE EQUIPO",
+    "industria_id": 93
+  },
+  {
+    "actividad_id": 268,
+    "codigo": "332000",
+    "nombre": "INSTALACIÓN DE MAQUINARIA Y EQUIPOS INDUSTRIALES",
+    "industria_id": 94
+  },
+  {
+    "actividad_id": 269,
+    "codigo": "351011",
+    "nombre": "GENERACIÓN DE ENERGÍA ELÉCTRICA EN CENTRALES HIDROELÉCTRICAS",
+    "industria_id": 95
+  },
+  {
+    "actividad_id": 270,
+    "codigo": "351012",
+    "nombre": "GENERACIÓN DE ENERGÍA ELÉCTRICA EN CENTRALES TERMOELÉCTRICAS",
+    "industria_id": 95
+  },
+  {
+    "actividad_id": 271,
+    "codigo": "351019",
+    "nombre": "GENERACIÓN DE ENERGÍA ELÉCTRICA EN OTRAS CENTRALES N.C.P.",
+    "industria_id": 95
+  },
+  {
+    "actividad_id": 272,
+    "codigo": "351020",
+    "nombre": "TRANSMISIÓN DE ENERGÍA ELÉCTRICA",
+    "industria_id": 95
+  },
+  {
+    "actividad_id": 273,
+    "codigo": "351030",
+    "nombre": "DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
+    "industria_id": 95
+  },
+  {
+    "actividad_id": 274,
+    "codigo": "352010",
+    "nombre": "REGASIFICACIÓN DE GAS NATURAL LICUADO (GNL)",
+    "industria_id": 96
+  },
+  {
+    "actividad_id": 275,
+    "codigo": "352020",
+    "nombre": "FABRICACIÓN DE GAS; DISTRIBUCIÓN DE COMBUSTIBLES GASEOSOS POR TUBERÍA, EXCEPTO REGASIFICACIÓN DE GNL",
+    "industria_id": 96
+  },
+  {
+    "actividad_id": 276,
+    "codigo": "353001",
+    "nombre": "SUMINISTRO DE VAPOR Y DE AIRE ACONDICIONADO",
+    "industria_id": 97
+  },
+  {
+    "actividad_id": 277,
+    "codigo": "353002",
+    "nombre": "ELABORACIÓN DE HIELO (EXCEPTO FABRICACIÓN DE HIELO SECO)",
+    "industria_id": 97
+  },
+  {
+    "actividad_id": 278,
+    "codigo": "360000",
+    "nombre": "CAPTACIÓN, TRATAMIENTO Y DISTRIBUCIÓN DE AGUA",
+    "industria_id": 98
+  },
+  {
+    "actividad_id": 279,
+    "codigo": "370000",
+    "nombre": "EVACUACIÓN Y TRATAMIENTO DE AGUAS SERVIDAS",
+    "industria_id": 99
+  },
+  {
+    "actividad_id": 280,
+    "codigo": "381100",
+    "nombre": "RECOGIDA DE DESECHOS NO PELIGROSOS",
+    "industria_id": 100
+  },
+  {
+    "actividad_id": 281,
+    "codigo": "381200",
+    "nombre": "RECOGIDA DE DESECHOS PELIGROSOS",
+    "industria_id": 100
+  },
+  {
+    "actividad_id": 282,
+    "codigo": "382100",
+    "nombre": "TRATAMIENTO Y ELIMINACIÓN DE DESECHOS NO PELIGROSOS",
+    "industria_id": 101
+  },
+  {
+    "actividad_id": 283,
+    "codigo": "382200",
+    "nombre": "TRATAMIENTO Y ELIMINACIÓN DE DESECHOS PELIGROSOS",
+    "industria_id": 101
+  },
+  {
+    "actividad_id": 284,
+    "codigo": "383001",
+    "nombre": "RECUPERACIÓN Y RECICLAMIENTO DE DESPERDICIOS Y DESECHOS METÁLICOS",
+    "industria_id": 102
+  },
+  {
+    "actividad_id": 285,
+    "codigo": "383002",
+    "nombre": "RECUPERACIÓN Y RECICLAMIENTO DE PAPEL",
+    "industria_id": 102
+  },
+  {
+    "actividad_id": 286,
+    "codigo": "383003",
+    "nombre": "RECUPERACIÓN Y RECICLAMIENTO DE VIDRIO",
+    "industria_id": 102
+  },
+  {
+    "actividad_id": 287,
+    "codigo": "383009",
+    "nombre": "RECUPERACIÓN Y RECICLAMIENTO DE OTROS DESPERDICIOS Y DESECHOS N.C.P.",
+    "industria_id": 102
+  },
+  {
+    "actividad_id": 288,
+    "codigo": "390000",
+    "nombre": "ACTIVIDADES DE DESCONTAMINACIÓN Y OTROS SERVICIOS DE GESTIÓN DE DESECHOS",
+    "industria_id": 103
+  },
+  {
+    "actividad_id": 289,
+    "codigo": "410010",
+    "nombre": "CONSTRUCCIÓN DE EDIFICIOS PARA USO RESIDENCIAL",
+    "industria_id": 104
+  },
+  {
+    "actividad_id": 290,
+    "codigo": "410020",
+    "nombre": "CONSTRUCCIÓN DE EDIFICIOS PARA USO NO RESIDENCIAL",
+    "industria_id": 104
+  },
+  {
+    "actividad_id": 291,
+    "codigo": "421000",
+    "nombre": "CONSTRUCCIÓN DE CARRETERAS Y LÍNEAS DE FERROCARRIL",
+    "industria_id": 105
+  },
+  {
+    "actividad_id": 292,
+    "codigo": "422000",
+    "nombre": "CONSTRUCCIÓN DE PROYECTOS DE SERVICIO PÚBLICO",
+    "industria_id": 106
+  },
+  {
+    "actividad_id": 293,
+    "codigo": "429000",
+    "nombre": "CONSTRUCCIÓN DE OTRAS OBRAS DE INGENIERÍA CIVIL",
+    "industria_id": 107
+  },
+  {
+    "actividad_id": 294,
+    "codigo": "431100",
+    "nombre": "DEMOLICIÓN",
+    "industria_id": 108
+  },
+  {
+    "actividad_id": 295,
+    "codigo": "431200",
+    "nombre": "PREPARACIÓN DEL TERRENO",
+    "industria_id": 108
+  },
+  {
+    "actividad_id": 296,
+    "codigo": "432100",
+    "nombre": "INSTALACIONES ELÉCTRICAS",
+    "industria_id": 109
+  },
+  {
+    "actividad_id": 297,
+    "codigo": "432200",
+    "nombre": "INSTALACIONES DE GASFITERÍA, CALEFACCIÓN Y AIRE ACONDICIONADO",
+    "industria_id": 109
+  },
+  {
+    "actividad_id": 298,
+    "codigo": "432900",
+    "nombre": "OTRAS INSTALACIONES PARA OBRAS DE CONSTRUCCIÓN",
+    "industria_id": 109
+  },
+  {
+    "actividad_id": 299,
+    "codigo": "433000",
+    "nombre": "TERMINACIÓN Y ACABADO DE EDIFICIOS",
+    "industria_id": 110
+  },
+  {
+    "actividad_id": 300,
+    "codigo": "439000",
+    "nombre": "OTRAS ACTIVIDADES ESPECIALIZADAS DE CONSTRUCCIÓN",
+    "industria_id": 111
+  },
+  {
+    "actividad_id": 301,
+    "codigo": "451001",
+    "nombre": "VENTA AL POR MAYOR DE VEHÍCULOS AUTOMOTORES",
+    "industria_id": 112
+  },
+  {
+    "actividad_id": 302,
+    "codigo": "451002",
+    "nombre": "VENTA AL POR MENOR DE VEHÍCULOS AUTOMOTORES NUEVOS O USADOS (INCLUYE COMPRAVENTA)",
+    "industria_id": 112
+  },
+  {
+    "actividad_id": 303,
+    "codigo": "452001",
+    "nombre": "SERVICIO DE LAVADO DE VEHÍCULOS AUTOMOTORES",
+    "industria_id": 113
+  },
+  {
+    "actividad_id": 304,
+    "codigo": "452002",
+    "nombre": "MANTENIMIENTO Y REPARACIÓN DE VEHÍCULOS AUTOMOTORES",
+    "industria_id": 113
+  },
+  {
+    "actividad_id": 305,
+    "codigo": "453000",
+    "nombre": "VENTA DE PARTES, PIEZAS Y ACCESORIOS PARA VEHÍCULOS AUTOMOTORES",
+    "industria_id": 114
+  },
+  {
+    "actividad_id": 306,
+    "codigo": "454001",
+    "nombre": "VENTA DE MOTOCICLETAS",
+    "industria_id": 115
+  },
+  {
+    "actividad_id": 307,
+    "codigo": "454002",
+    "nombre": "VENTA DE PARTES, PIEZAS Y ACCESORIOS DE MOTOCICLETAS",
+    "industria_id": 115
+  },
+  {
+    "actividad_id": 308,
+    "codigo": "454003",
+    "nombre": "MANTENIMIENTO Y REPARACIÓN DE MOTOCICLETAS",
+    "industria_id": 115
+  },
+  {
+    "actividad_id": 309,
+    "codigo": "461001",
+    "nombre": "CORRETAJE AL POR MAYOR DE PRODUCTOS AGRÍCOLAS",
+    "industria_id": 116
+  },
+  {
+    "actividad_id": 310,
+    "codigo": "461002",
+    "nombre": "CORRETAJE AL POR MAYOR DE GANADO",
+    "industria_id": 116
+  },
+  {
+    "actividad_id": 311,
+    "codigo": "461009",
+    "nombre": "OTROS TIPOS DE CORRETAJES O REMATES AL POR MAYOR N.C.P.",
+    "industria_id": 116
+  },
+  {
+    "actividad_id": 312,
+    "codigo": "462010",
+    "nombre": "VENTA AL POR MAYOR DE MATERIAS PRIMAS AGRÍCOLAS",
+    "industria_id": 117
+  },
+  {
+    "actividad_id": 313,
+    "codigo": "462020",
+    "nombre": "VENTA AL POR MAYOR DE ANIMALES VIVOS",
+    "industria_id": 117
+  },
+  {
+    "actividad_id": 314,
+    "codigo": "462090",
+    "nombre": "VENTA AL POR MAYOR DE OTRAS MATERIAS PRIMAS AGROPECUARIAS N.C.P.",
+    "industria_id": 117
+  },
+  {
+    "actividad_id": 315,
+    "codigo": "463011",
+    "nombre": "VENTA AL POR MAYOR DE FRUTAS Y VERDURAS",
+    "industria_id": 118
+  },
+  {
+    "actividad_id": 316,
+    "codigo": "463012",
+    "nombre": "VENTA AL POR MAYOR DE CARNE Y PRODUCTOS CÁRNICOS",
+    "industria_id": 118
+  },
+  {
+    "actividad_id": 317,
+    "codigo": "463013",
+    "nombre": "VENTA AL POR MAYOR DE PRODUCTOS DEL MAR (PESCADOS, MARISCOS Y ALGAS)",
+    "industria_id": 118
+  },
+  {
+    "actividad_id": 318,
+    "codigo": "463014",
+    "nombre": "VENTA AL POR MAYOR DE PRODUCTOS DE CONFITERÍA",
+    "industria_id": 118
+  },
+  {
+    "actividad_id": 319,
+    "codigo": "463019",
+    "nombre": "VENTA AL POR MAYOR DE HUEVOS, LÁCTEOS, ABARROTES Y DE OTROS ALIMENTOS N.C.P.",
+    "industria_id": 118
+  },
+  {
+    "actividad_id": 320,
+    "codigo": "463020",
+    "nombre": "VENTA AL POR MAYOR DE BEBIDAS ALCOHÓLICAS Y NO ALCOHÓLICAS",
+    "industria_id": 118
+  },
+  {
+    "actividad_id": 321,
+    "codigo": "463030",
+    "nombre": "VENTA AL POR MAYOR DE TABACO",
+    "industria_id": 118
+  },
+  {
+    "actividad_id": 322,
+    "codigo": "464100",
+    "nombre": "VENTA AL POR MAYOR DE PRODUCTOS TEXTILES, PRENDAS DE VESTIR Y CALZADO",
+    "industria_id": 119
+  },
+  {
+    "actividad_id": 323,
+    "codigo": "464901",
+    "nombre": "VENTA AL POR MAYOR DE MUEBLES, EXCEPTO MUEBLES DE OFICINA",
+    "industria_id": 119
+  },
+  {
+    "actividad_id": 324,
+    "codigo": "464902",
+    "nombre": "VENTA AL POR MAYOR DE ARTÍCULOS ELÉCTRICOS Y ELECTRÓNICOS PARA EL HOGAR",
+    "industria_id": 119
+  },
+  {
+    "actividad_id": 325,
+    "codigo": "464903",
+    "nombre": "VENTA AL POR MAYOR DE ARTÍCULOS DE PERFUMERÍA, DE TOCADOR Y COSMÉTICOS",
+    "industria_id": 119
+  },
+  {
+    "actividad_id": 326,
+    "codigo": "464904",
+    "nombre": "VENTA AL POR MAYOR DE ARTÍCULOS DE PAPELERÍA Y ESCRITORIO",
+    "industria_id": 119
+  },
+  {
+    "actividad_id": 327,
+    "codigo": "464905",
+    "nombre": "VENTA AL POR MAYOR DE LIBROS",
+    "industria_id": 119
+  },
+  {
+    "actividad_id": 328,
+    "codigo": "464906",
+    "nombre": "VENTA AL POR MAYOR DE DIARIOS Y REVISTAS",
+    "industria_id": 119
+  },
+  {
+    "actividad_id": 329,
+    "codigo": "464907",
+    "nombre": "VENTA AL POR MAYOR DE PRODUCTOS FARMACÉUTICOS Y MEDICINALES",
+    "industria_id": 119
+  },
+  {
+    "actividad_id": 330,
+    "codigo": "464908",
+    "nombre": "VENTA AL POR MAYOR DE INSTRUMENTOS CIENTÍFICOS Y QUIRÚRGICOS",
+    "industria_id": 119
+  },
+  {
+    "actividad_id": 331,
+    "codigo": "464909",
+    "nombre": "VENTA AL POR MAYOR DE OTROS ENSERES DOMÉSTICOS N.C.P.",
+    "industria_id": 119
+  },
+  {
+    "actividad_id": 332,
+    "codigo": "465100",
+    "nombre": "VENTA AL POR MAYOR DE COMPUTADORES, EQUIPO PERIFÉRICO Y PROGRAMAS INFORMÁTICOS",
+    "industria_id": 120
+  },
+  {
+    "actividad_id": 333,
+    "codigo": "465200",
+    "nombre": "VENTA AL POR MAYOR DE EQUIPO, PARTES Y PIEZAS ELECTRÓNICOS Y DE TELECOMUNICACIONES",
+    "industria_id": 120
+  },
+  {
+    "actividad_id": 334,
+    "codigo": "465300",
+    "nombre": "VENTA AL POR MAYOR DE MAQUINARIA, EQUIPO Y MATERIALES AGROPECUARIOS",
+    "industria_id": 120
+  },
+  {
+    "actividad_id": 335,
+    "codigo": "465901",
+    "nombre": "VENTA AL POR MAYOR DE MAQUINARIA METALÚRGICA, PARA LA MINERÍA, EXTRACCIÓN DE PETRÓLEO Y CONSTRUCCIÓN",
+    "industria_id": 120
+  },
+  {
+    "actividad_id": 336,
+    "codigo": "465902",
+    "nombre": "VENTA AL POR MAYOR DE MAQUINARIA PARA LA ELABORACIÓN DE ALIMENTOS, BEBIDAS Y TABACO",
+    "industria_id": 120
+  },
+  {
+    "actividad_id": 337,
+    "codigo": "465903",
+    "nombre": "VENTA AL POR MAYOR DE MAQUINARIA PARA LA INDUSTRIA TEXTIL, DEL CUERO Y DEL CALZADO",
+    "industria_id": 120
+  },
+  {
+    "actividad_id": 338,
+    "codigo": "465904",
+    "nombre": "VENTA AL POR MAYOR DE MAQUINARIA Y EQUIPO DE OFICINA; VENTA AL POR MAYOR DE MUEBLES DE OFICINA",
+    "industria_id": 120
+  },
+  {
+    "actividad_id": 339,
+    "codigo": "465905",
+    "nombre": "VENTA AL POR MAYOR DE EQUIPO DE TRANSPORTE(EXCEPTO VEHÍCULOS AUTOMOTORES, MOTOCICLETAS Y BICICLETAS)",
+    "industria_id": 120
+  },
+  {
+    "actividad_id": 340,
+    "codigo": "465909",
+    "nombre": "VENTA AL POR MAYOR DE OTROS TIPOS DE MAQUINARIA Y EQUIPO N.C.P.",
+    "industria_id": 120
+  },
+  {
+    "actividad_id": 341,
+    "codigo": "466100",
+    "nombre": "VENTA AL POR MAYOR DE COMBUSTIBLES SÓLIDOS, LÍQUIDOS Y GASEOSOS Y PRODUCTOS CONEXOS",
+    "industria_id": 121
+  },
+  {
+    "actividad_id": 342,
+    "codigo": "466200",
+    "nombre": "VENTA AL POR MAYOR DE METALES Y MINERALES METALÍFEROS",
+    "industria_id": 121
+  },
+  {
+    "actividad_id": 343,
+    "codigo": "466301",
+    "nombre": "VENTA AL POR MAYOR DE MADERA EN BRUTO Y PRODUCTOS PRIMARIOS DE LA ELABORACIÓN DE MADERA",
+    "industria_id": 121
+  },
+  {
+    "actividad_id": 344,
+    "codigo": "466302",
+    "nombre": "VENTA AL POR MAYOR DE MATERIALES DE CONSTRUCCIÓN, ARTÍCULOS DE FERRETERÍA, GASFITERÍA Y CALEFACCIÓN",
+    "industria_id": 121
+  },
+  {
+    "actividad_id": 345,
+    "codigo": "466901",
+    "nombre": "VENTA AL POR MAYOR DE PRODUCTOS QUÍMICOS",
+    "industria_id": 121
+  },
+  {
+    "actividad_id": 346,
+    "codigo": "466902",
+    "nombre": "VENTA AL POR MAYOR DE DESECHOS METÁLICOS (CHATARRA)",
+    "industria_id": 121
+  },
+  {
+    "actividad_id": 347,
+    "codigo": "466909",
+    "nombre": "VENTA AL POR MAYOR DE DESPERDICIOS, DESECHOS Y OTROS PRODUCTOS N.C.P.",
+    "industria_id": 121
+  },
+  {
+    "actividad_id": 348,
+    "codigo": "469000",
+    "nombre": "VENTA AL POR MAYOR NO ESPECIALIZADA",
+    "industria_id": 122
+  },
+  {
+    "actividad_id": 349,
+    "codigo": "471100",
+    "nombre": "VENTA AL POR MENOR EN COMERCIOS DE ALIMENTOS, BEBIDAS O TABACO (SUPERMERCADOS E HIPERMERCADOS)",
+    "industria_id": 123
+  },
+  {
+    "actividad_id": 350,
+    "codigo": "471910",
+    "nombre": "VENTA AL POR MENOR EN COMERCIOS DE VESTUARIO Y PRODUCTOS PARA EL HOGAR (GRANDES TIENDAS)",
+    "industria_id": 123
+  },
+  {
+    "actividad_id": 351,
+    "codigo": "471990",
+    "nombre": "OTRAS ACTIVIDADES DE VENTA AL POR MENOR EN COMERCIOS NO ESPECIALIZADOS N.C.P.",
+    "industria_id": 123
+  },
+  {
+    "actividad_id": 352,
+    "codigo": "472101",
+    "nombre": "VENTA AL POR MENOR DE ALIMENTOS EN COMERCIOS ESPECIALIZADOS (ALMACENES PEQUEÑOS Y MINIMARKET)",
+    "industria_id": 124
+  },
+  {
+    "actividad_id": 353,
+    "codigo": "472102",
+    "nombre": "VENTA AL POR MENOR EN COMERCIOS ESPECIALIZADOS DE CARNE Y PRODUCTOS CÁRNICOS",
+    "industria_id": 124
+  },
+  {
+    "actividad_id": 354,
+    "codigo": "472103",
+    "nombre": "VENTA AL POR MENOR EN COMERCIOS ESPECIALIZADOS DE FRUTAS Y VERDURAS (VERDULERÍAS)",
+    "industria_id": 124
+  },
+  {
+    "actividad_id": 355,
+    "codigo": "472104",
+    "nombre": "VENTA AL POR MENOR EN COMERCIOS ESPECIALIZADOS DE PESCADO, MARISCOS Y PRODUCTOS CONEXOS",
+    "industria_id": 124
+  },
+  {
+    "actividad_id": 356,
+    "codigo": "472105",
+    "nombre": "VENTA AL POR MENOR EN COMERCIOS ESPECIALIZADOS DE PRODUCTOS DE PANADERÍA Y PASTELERÍA",
+    "industria_id": 124
+  },
+  {
+    "actividad_id": 357,
+    "codigo": "472109",
+    "nombre": "VENTA AL POR MENOR EN COMERCIOS ESPECIALIZADOS DE HUEVOS, CONFITES Y PRODUCTOS ALIMENTICIOS N.C.P.",
+    "industria_id": 124
+  },
+  {
+    "actividad_id": 358,
+    "codigo": "472200",
+    "nombre": "VENTA AL POR MENOR DE BEBIDAS ALCOHÓLICAS Y NO ALCOHÓLICAS EN COMERCIOS ESPECIALIZADOS (BOTILLERÍAS)",
+    "industria_id": 124
+  },
+  {
+    "actividad_id": 359,
+    "codigo": "472300",
+    "nombre": "VENTA AL POR MENOR DE TABACO Y PRODUCTOS DE TABACO EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 124
+  },
+  {
+    "actividad_id": 360,
+    "codigo": "473000",
+    "nombre": "VENTA AL POR MENOR DE COMBUSTIBLES PARA VEHÍCULOS AUTOMOTORES EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 125
+  },
+  {
+    "actividad_id": 361,
+    "codigo": "474100",
+    "nombre": "VENTA AL POR MENOR DE COMPUTADORES, EQUIPO PERIFÉRICO, PROGRAMAS INFORMÁTICOS Y EQUIPO DE TELECOM.",
+    "industria_id": 125
+  },
+  {
+    "actividad_id": 362,
+    "codigo": "474200",
+    "nombre": "VENTA AL POR MENOR DE EQUIPO DE SONIDO Y DE VIDEO EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 125
+  },
+  {
+    "actividad_id": 363,
+    "codigo": "475100",
+    "nombre": "VENTA AL POR MENOR DE TELAS, LANAS, HILOS Y SIMILARES EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 126
+  },
+  {
+    "actividad_id": 364,
+    "codigo": "475201",
+    "nombre": "VENTA AL POR MENOR DE ARTÍCULOS DE FERRETERÍA Y MATERIALES DE CONSTRUCCIÓN",
+    "industria_id": 126
+  },
+  {
+    "actividad_id": 365,
+    "codigo": "475202",
+    "nombre": "VENTA AL POR MENOR DE PINTURAS, BARNICES Y LACAS EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 126
+  },
+  {
+    "actividad_id": 366,
+    "codigo": "475203",
+    "nombre": "VENTA AL POR MENOR DE PRODUCTOS DE VIDRIO EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 126
+  },
+  {
+    "actividad_id": 367,
+    "codigo": "475300",
+    "nombre": "VENTA AL POR MENOR DE TAPICES, ALFOMBRAS Y CUBRIMIENTOS PARA PAREDES Y PISOS",
+    "industria_id": 126
+  },
+  {
+    "actividad_id": 368,
+    "codigo": "475901",
+    "nombre": "VENTA AL POR MENOR DE MUEBLES Y COLCHONES EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 126
+  },
+  {
+    "actividad_id": 369,
+    "codigo": "475902",
+    "nombre": "VENTA AL POR MENOR DE INSTRUMENTOS MUSICALES EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 126
+  },
+  {
+    "actividad_id": 370,
+    "codigo": "475909",
+    "nombre": "VENTA AL POR MENOR DE APARATOS ELÉCTRICOS, TEXTILES PARA EL HOGAR Y OTROS ENSERES DOMÉSTICOS N.C.P.",
+    "industria_id": 126
+  },
+  {
+    "actividad_id": 371,
+    "codigo": "476101",
+    "nombre": "VENTA AL POR MENOR DE LIBROS EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 127
+  },
+  {
+    "actividad_id": 372,
+    "codigo": "476102",
+    "nombre": "VENTA AL POR MENOR DE DIARIOS Y REVISTAS EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 127
+  },
+  {
+    "actividad_id": 373,
+    "codigo": "476103",
+    "nombre": "VENTA AL POR MENOR DE ARTÍCULOS DE PAPELERÍA Y ESCRITORIO EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 127
+  },
+  {
+    "actividad_id": 374,
+    "codigo": "476200",
+    "nombre": "VENTA AL POR MENOR DE GRABACIONES DE MÚSICA Y DE VIDEO EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 127
+  },
+  {
+    "actividad_id": 375,
+    "codigo": "476301",
+    "nombre": "VENTA AL POR MENOR DE ARTÍCULOS DE CAZA Y PESCA EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 127
+  },
+  {
+    "actividad_id": 376,
+    "codigo": "476302",
+    "nombre": "VENTA AL POR MENOR DE BICICLETAS Y SUS REPUESTOS EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 127
+  },
+  {
+    "actividad_id": 377,
+    "codigo": "476309",
+    "nombre": "VENTA AL POR MENOR DE OTROS ARTÍCULOS Y EQUIPOS DE DEPORTE N.C.P.",
+    "industria_id": 127
+  },
+  {
+    "actividad_id": 378,
+    "codigo": "476400",
+    "nombre": "VENTA AL POR MENOR DE JUEGOS Y JUGUETES EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 127
+  },
+  {
+    "actividad_id": 379,
+    "codigo": "477101",
+    "nombre": "VENTA AL POR MENOR DE CALZADO EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 128
+  },
+  {
+    "actividad_id": 380,
+    "codigo": "477102",
+    "nombre": "VENTA AL POR MENOR DE PRENDAS Y ACCESORIOS DE VESTIR EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 128
+  },
+  {
+    "actividad_id": 381,
+    "codigo": "477103",
+    "nombre": "VENTA AL POR MENOR DE CARTERAS, MALETAS Y OTROS ACCESORIOS DE VIAJE EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 128
+  },
+  {
+    "actividad_id": 382,
+    "codigo": "477201",
+    "nombre": "VENTA AL POR MENOR DE PRODUCTOS FARMACÉUTICOS Y MEDICINALES EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 128
+  },
+  {
+    "actividad_id": 383,
+    "codigo": "477202",
+    "nombre": "VENTA AL POR MENOR DE ARTÍCULOS ORTOPÉDICOS EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 128
+  },
+  {
+    "actividad_id": 384,
+    "codigo": "477203",
+    "nombre": "VENTA AL POR MENOR DE ARTÍCULOS DE PERFUMERÍA, DE TOCADOR Y COSMÉTICOS EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 128
+  },
+  {
+    "actividad_id": 385,
+    "codigo": "477310",
+    "nombre": "VENTA AL POR MENOR DE GAS LICUADO EN BOMBONAS (CILINDROS) EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 128
+  },
+  {
+    "actividad_id": 386,
+    "codigo": "477391",
+    "nombre": "VENTA AL POR MENOR DE ALIMENTO Y ACCESORIOS PARA MASCOTAS EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 128
+  },
+  {
+    "actividad_id": 387,
+    "codigo": "477392",
+    "nombre": "VENTA AL POR MENOR DE ARMAS Y MUNICIONES EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 128
+  },
+  {
+    "actividad_id": 388,
+    "codigo": "477393",
+    "nombre": "VENTA AL POR MENOR DE ARTÍCULOS ÓPTICOS EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 128
+  },
+  {
+    "actividad_id": 389,
+    "codigo": "477394",
+    "nombre": "VENTA AL POR MENOR DE ARTÍCULOS DE JOYERÍA, BISUTERÍA Y RELOJERÍA EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 128
+  },
+  {
+    "actividad_id": 390,
+    "codigo": "477395",
+    "nombre": "VENTA AL POR MENOR DE CARBÓN, LEÑA Y OTROS COMBUSTIBLES DE USO DOMÉSTICO EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 128
+  },
+  {
+    "actividad_id": 391,
+    "codigo": "477396",
+    "nombre": "VENTA AL POR MENOR DE RECUERDOS, ARTESANÍAS Y ARTÍCULOS RELIGIOSOS EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 128
+  },
+  {
+    "actividad_id": 392,
+    "codigo": "477397",
+    "nombre": "VENTA AL POR MENOR DE FLORES, PLANTAS, ARBOLES, SEMILLAS Y ABONOS EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 128
+  },
+  {
+    "actividad_id": 393,
+    "codigo": "477398",
+    "nombre": "VENTA AL POR MENOR DE MASCOTAS EN COMERCIOS ESPECIALIZADOS",
+    "industria_id": 128
+  },
+  {
+    "actividad_id": 394,
+    "codigo": "477399",
+    "nombre": "VENTA AL POR MENOR DE OTROS PRODUCTOS EN COMERCIOS ESPECIALIZADOS N.C.P.",
+    "industria_id": 128
+  },
+  {
+    "actividad_id": 395,
+    "codigo": "477401",
+    "nombre": "VENTA AL POR MENOR DE ANTIGÜEDADES EN COMERCIOS",
+    "industria_id": 128
+  },
+  {
+    "actividad_id": 396,
+    "codigo": "477402",
+    "nombre": "VENTA AL POR MENOR DE ROPA USADA EN COMERCIOS",
+    "industria_id": 128
+  },
+  {
+    "actividad_id": 397,
+    "codigo": "477409",
+    "nombre": "VENTA AL POR MENOR DE OTROS ARTÍCULOS DE SEGUNDA MANO EN COMERCIOS N.C.P.",
+    "industria_id": 128
+  },
+  {
+    "actividad_id": 398,
+    "codigo": "478100",
+    "nombre": "VENTA AL POR MENOR DE ALIMENTOS, BEBIDAS Y TABACO EN PUESTOS DE VENTA Y MERCADOS (INCLUYE FERIAS)",
+    "industria_id": 129
+  },
+  {
+    "actividad_id": 399,
+    "codigo": "478200",
+    "nombre": "VENTA AL POR MENOR DE PRODUCTOS TEXTILES, PRENDAS DE VESTIR Y CALZADO EN PUESTOS DE VENTA Y MERCADOS",
+    "industria_id": 129
+  },
+  {
+    "actividad_id": 400,
+    "codigo": "478900",
+    "nombre": "VENTA AL POR MENOR DE OTROS PRODUCTOS EN PUESTOS DE VENTA Y MERCADOS (INCLUYE FERIAS)",
+    "industria_id": 129
+  },
+  {
+    "actividad_id": 401,
+    "codigo": "479100",
+    "nombre": "VENTA AL POR MENOR POR CORREO, POR INTERNET Y VÍA TELEFÓNICA",
+    "industria_id": 130
+  },
+  {
+    "actividad_id": 402,
+    "codigo": "479901",
+    "nombre": "VENTA AL POR MENOR REALIZADA POR INDEPENDIENTES EN LA LOCOMOCIÓN COLECTIVA (LEY 20.388)",
+    "industria_id": 130
+  },
+  {
+    "actividad_id": 403,
+    "codigo": "479902",
+    "nombre": "VENTA AL POR MENOR MEDIANTE MAQUINAS EXPENDEDORAS",
+    "industria_id": 130
+  },
+  {
+    "actividad_id": 404,
+    "codigo": "479903",
+    "nombre": "VENTA AL POR MENOR POR COMISIONISTAS (NO DEPENDIENTES DE COMERCIOS)",
+    "industria_id": 130
+  },
+  {
+    "actividad_id": 405,
+    "codigo": "479909",
+    "nombre": "OTRAS ACTIVIDADES DE VENTA POR MENOR NO REALIZADAS EN COMERCIOS, PUESTOS DE VENTA O MERCADOS N.C.P.",
+    "industria_id": 130
+  },
+  {
+    "actividad_id": 406,
+    "codigo": "491100",
+    "nombre": "TRANSPORTE INTERURBANO DE PASAJEROS POR FERROCARRIL",
+    "industria_id": 131
+  },
+  {
+    "actividad_id": 407,
+    "codigo": "491200",
+    "nombre": "TRANSPORTE DE CARGA POR FERROCARRIL",
+    "industria_id": 131
+  },
+  {
+    "actividad_id": 408,
+    "codigo": "492110",
+    "nombre": "TRANSPORTE URBANO Y SUBURBANO DE PASAJEROS VÍA METRO Y METROTREN",
+    "industria_id": 132
+  },
+  {
+    "actividad_id": 409,
+    "codigo": "492120",
+    "nombre": "TRANSPORTE URBANO Y SUBURBANO DE PASAJEROS VÍA LOCOMOCIÓN COLECTIVA",
+    "industria_id": 132
+  },
+  {
+    "actividad_id": 410,
+    "codigo": "492130",
+    "nombre": "TRANSPORTE DE PASAJEROS VÍA TAXI COLECTIVO",
+    "industria_id": 132
+  },
+  {
+    "actividad_id": 411,
+    "codigo": "492190",
+    "nombre": "OTRAS ACTIVIDADES DE TRANSPORTE URBANO Y SUBURBANO DE PASAJEROS POR VÍA TERRESTRE N.C.P.",
+    "industria_id": 132
+  },
+  {
+    "actividad_id": 412,
+    "codigo": "492210",
+    "nombre": "SERVICIOS DE TRANSPORTE DE ESCOLARES",
+    "industria_id": 132
+  },
+  {
+    "actividad_id": 413,
+    "codigo": "492220",
+    "nombre": "SERVICIOS DE TRANSPORTE DE TRABAJADORES",
+    "industria_id": 132
+  },
+  {
+    "actividad_id": 414,
+    "codigo": "492230",
+    "nombre": "SERVICIOS DE TRANSPORTE DE PASAJEROS EN TAXIS LIBRES Y RADIOTAXIS",
+    "industria_id": 132
+  },
+  {
+    "actividad_id": 415,
+    "codigo": "492240",
+    "nombre": "SERVICIOS DE TRANSPORTE A TURISTAS",
+    "industria_id": 132
+  },
+  {
+    "actividad_id": 416,
+    "codigo": "492250",
+    "nombre": "TRANSPORTE DE PASAJEROS EN BUSES INTERURBANOS",
+    "industria_id": 132
+  },
+  {
+    "actividad_id": 417,
+    "codigo": "492290",
+    "nombre": "OTRAS ACTIVIDADES DE TRANSPORTE DE PASAJEROS POR VÍA TERRESTRE N.C.P.",
+    "industria_id": 132
+  },
+  {
+    "actividad_id": 418,
+    "codigo": "492300",
+    "nombre": "TRANSPORTE DE CARGA POR CARRETERA",
+    "industria_id": 132
+  },
+  {
+    "actividad_id": 419,
+    "codigo": "493010",
+    "nombre": "TRANSPORTE POR OLEODUCTOS",
+    "industria_id": 133
+  },
+  {
+    "actividad_id": 420,
+    "codigo": "493020",
+    "nombre": "TRANSPORTE POR GASODUCTOS",
+    "industria_id": 133
+  },
+  {
+    "actividad_id": 421,
+    "codigo": "493090",
+    "nombre": "OTRAS ACTIVIDADES DE TRANSPORTE POR TUBERÍAS N.C.P.",
+    "industria_id": 133
+  },
+  {
+    "actividad_id": 422,
+    "codigo": "501100",
+    "nombre": "TRANSPORTE DE PASAJEROS MARÍTIMO Y DE CABOTAJE",
+    "industria_id": 134
+  },
+  {
+    "actividad_id": 423,
+    "codigo": "501200",
+    "nombre": "TRANSPORTE DE CARGA MARÍTIMO Y DE CABOTAJE",
+    "industria_id": 134
+  },
+  {
+    "actividad_id": 424,
+    "codigo": "502100",
+    "nombre": "TRANSPORTE DE PASAJEROS POR VÍAS DE NAVEGACIÓN INTERIORES",
+    "industria_id": 135
+  },
+  {
+    "actividad_id": 425,
+    "codigo": "502200",
+    "nombre": "TRANSPORTE DE CARGA POR VÍAS DE NAVEGACIÓN INTERIORES",
+    "industria_id": 135
+  },
+  {
+    "actividad_id": 426,
+    "codigo": "511000",
+    "nombre": "TRANSPORTE DE PASAJEROS POR VÍA AÉREA",
+    "industria_id": 136
+  },
+  {
+    "actividad_id": 427,
+    "codigo": "512000",
+    "nombre": "TRANSPORTE DE CARGA POR VÍA AÉREA",
+    "industria_id": 137
+  },
+  {
+    "actividad_id": 428,
+    "codigo": "521001",
+    "nombre": "EXPLOTACIÓN DE FRIGORÍFICOS PARA ALMACENAMIENTO Y DEPÓSITO",
+    "industria_id": 138
+  },
+  {
+    "actividad_id": 429,
+    "codigo": "521009",
+    "nombre": "OTROS SERVICIOS DE ALMACENAMIENTO Y DEPÓSITO N.C.P.",
+    "industria_id": 138
+  },
+  {
+    "actividad_id": 430,
+    "codigo": "522110",
+    "nombre": "EXPLOTACIÓN DE TERMINALES TERRESTRES DE PASAJEROS",
+    "industria_id": 139
+  },
+  {
+    "actividad_id": 431,
+    "codigo": "522120",
+    "nombre": "EXPLOTACIÓN DE ESTACIONAMIENTOS DE VEHÍCULOS AUTOMOTORES Y PARQUÍMETROS",
+    "industria_id": 139
+  },
+  {
+    "actividad_id": 432,
+    "codigo": "522130",
+    "nombre": "SERVICIOS PRESTADOS POR CONCESIONARIOS DE CARRETERAS",
+    "industria_id": 139
+  },
+  {
+    "actividad_id": 433,
+    "codigo": "522190",
+    "nombre": "ACTIVIDADES DE SERVICIOS VINCULADAS AL TRANSPORTE TERRESTRE N.C.P.",
+    "industria_id": 139
+  },
+  {
+    "actividad_id": 434,
+    "codigo": "522200",
+    "nombre": "ACTIVIDADES DE SERVICIOS VINCULADAS AL TRANSPORTE ACUÁTICO",
+    "industria_id": 139
+  },
+  {
+    "actividad_id": 435,
+    "codigo": "522300",
+    "nombre": "ACTIVIDADES DE SERVICIOS VINCULADAS AL TRANSPORTE AÉREO",
+    "industria_id": 139
+  },
+  {
+    "actividad_id": 436,
+    "codigo": "522400",
+    "nombre": "MANIPULACIÓN DE LA CARGA",
+    "industria_id": 139
+  },
+  {
+    "actividad_id": 437,
+    "codigo": "522910",
+    "nombre": "AGENCIAS DE ADUANAS",
+    "industria_id": 139
+  },
+  {
+    "actividad_id": 438,
+    "codigo": "522920",
+    "nombre": "AGENCIAS DE NAVES",
+    "industria_id": 139
+  },
+  {
+    "actividad_id": 439,
+    "codigo": "522990",
+    "nombre": "OTRAS ACTIVIDADES DE APOYO AL TRANSPORTE N.C.P.",
+    "industria_id": 139
+  },
+  {
+    "actividad_id": 440,
+    "codigo": "531000",
+    "nombre": "ACTIVIDADES POSTALES",
+    "industria_id": 140
+  },
+  {
+    "actividad_id": 441,
+    "codigo": "532000",
+    "nombre": "ACTIVIDADES DE MENSAJERÍA",
+    "industria_id": 141
+  },
+  {
+    "actividad_id": 442,
+    "codigo": "551001",
+    "nombre": "ACTIVIDADES DE HOTELES",
+    "industria_id": 142
+  },
+  {
+    "actividad_id": 443,
+    "codigo": "551002",
+    "nombre": "ACTIVIDADES DE MOTELES",
+    "industria_id": 142
+  },
+  {
+    "actividad_id": 444,
+    "codigo": "551003",
+    "nombre": "ACTIVIDADES DE RESIDENCIALES PARA TURISTAS",
+    "industria_id": 142
+  },
+  {
+    "actividad_id": 445,
+    "codigo": "551009",
+    "nombre": "OTRAS ACTIVIDADES DE ALOJAMIENTO PARA TURISTAS N.C.P.",
+    "industria_id": 142
+  },
+  {
+    "actividad_id": 446,
+    "codigo": "552000",
+    "nombre": "ACTIVIDADES DE CAMPING Y DE PARQUES PARA CASAS RODANTES",
+    "industria_id": 143
+  },
+  {
+    "actividad_id": 447,
+    "codigo": "559001",
+    "nombre": "ACTIVIDADES DE RESIDENCIALES PARA ESTUDIANTES Y TRABAJADORES",
+    "industria_id": 144
+  },
+  {
+    "actividad_id": 448,
+    "codigo": "559009",
+    "nombre": "OTRAS ACTIVIDADES DE ALOJAMIENTO N.C.P.",
+    "industria_id": 144
+  },
+  {
+    "actividad_id": 449,
+    "codigo": "561000",
+    "nombre": "ACTIVIDADES DE RESTAURANTES Y DE SERVICIO MÓVIL DE COMIDAS",
+    "industria_id": 145
+  },
+  {
+    "actividad_id": 450,
+    "codigo": "562100",
+    "nombre": "SUMINISTRO DE COMIDAS POR ENCARGO (SERVICIOS DE BANQUETERÍA)",
+    "industria_id": 146
+  },
+  {
+    "actividad_id": 451,
+    "codigo": "562900",
+    "nombre": "SUMINISTRO INDUSTRIAL DE COMIDAS POR ENCARGO; CONCESIÓN DE SERVICIOS DE ALIMENTACIÓN",
+    "industria_id": 146
+  },
+  {
+    "actividad_id": 452,
+    "codigo": "563001",
+    "nombre": "ACTIVIDADES DE DISCOTECAS Y CABARET (NIGHT CLUB), CON PREDOMINIO DEL SERVICIO DE BEBIDAS",
+    "industria_id": 147
+  },
+  {
+    "actividad_id": 453,
+    "codigo": "563009",
+    "nombre": "OTRAS ACTIVIDADES DE SERVICIO DE BEBIDAS N.C.P.",
+    "industria_id": 147
+  },
+  {
+    "actividad_id": 454,
+    "codigo": "581100",
+    "nombre": "EDICIÓN DE LIBROS",
+    "industria_id": 148
+  },
+  {
+    "actividad_id": 455,
+    "codigo": "581200",
+    "nombre": "EDICIÓN DE DIRECTORIOS Y LISTAS DE CORREO",
+    "industria_id": 148
+  },
+  {
+    "actividad_id": 456,
+    "codigo": "581300",
+    "nombre": "EDICIÓN DE DIARIOS, REVISTAS Y OTRAS PUBLICACIONES PERIÓDICAS",
+    "industria_id": 148
+  },
+  {
+    "actividad_id": 457,
+    "codigo": "581900",
+    "nombre": "OTRAS ACTIVIDADES DE EDICIÓN",
+    "industria_id": 148
+  },
+  {
+    "actividad_id": 458,
+    "codigo": "582000",
+    "nombre": "EDICIÓN DE PROGRAMAS INFORMÁTICOS",
+    "industria_id": 149
+  },
+  {
+    "actividad_id": 459,
+    "codigo": "591100",
+    "nombre": "ACTIVIDADES DE PRODUCCIÓN DE PELÍCULAS CINEMATOGRÁFICAS, VIDEOS Y PROGRAMAS DE TELEVISIÓN",
+    "industria_id": 150
+  },
+  {
+    "actividad_id": 460,
+    "codigo": "591200",
+    "nombre": "ACTIVIDADES DE POSTPRODUCCIÓN DE PELÍCULAS CINEMATOGRÁFICAS, VIDEOS Y PROGRAMAS DE TELEVISIÓN",
+    "industria_id": 150
+  },
+  {
+    "actividad_id": 461,
+    "codigo": "591300",
+    "nombre": "ACTIVIDADES DE DISTRIBUCIÓN DE PELÍCULAS CINEMATOGRÁFICAS, VIDEOS Y PROGRAMAS DE TELEVISIÓN",
+    "industria_id": 150
+  },
+  {
+    "actividad_id": 462,
+    "codigo": "591400",
+    "nombre": "ACTIVIDADES DE EXHIBICIÓN DE PELÍCULAS CINEMATOGRÁFICAS Y CINTAS DE VIDEO",
+    "industria_id": 150
+  },
+  {
+    "actividad_id": 463,
+    "codigo": "592000",
+    "nombre": "ACTIVIDADES DE GRABACIÓN DE SONIDO Y EDICIÓN DE MÚSICA",
+    "industria_id": 151
+  },
+  {
+    "actividad_id": 464,
+    "codigo": "601000",
+    "nombre": "TRANSMISIONES DE RADIO",
+    "industria_id": 152
+  },
+  {
+    "actividad_id": 465,
+    "codigo": "602000",
+    "nombre": "PROGRAMACIÓN Y TRANSMISIONES DE TELEVISIÓN",
+    "industria_id": 153
+  },
+  {
+    "actividad_id": 466,
+    "codigo": "611010",
+    "nombre": "TELEFONÍA FIJA",
+    "industria_id": 154
+  },
+  {
+    "actividad_id": 467,
+    "codigo": "611020",
+    "nombre": "TELEFONÍA LARGA DISTANCIA",
+    "industria_id": 154
+  },
+  {
+    "actividad_id": 468,
+    "codigo": "611030",
+    "nombre": "TELEVISIÓN DE PAGO POR CABLE",
+    "industria_id": 154
+  },
+  {
+    "actividad_id": 469,
+    "codigo": "611090",
+    "nombre": "OTROS SERVICIOS DE TELECOMUNICACIONES ALÁMBRICAS N.C.P.",
+    "industria_id": 154
+  },
+  {
+    "actividad_id": 470,
+    "codigo": "612010",
+    "nombre": "TELEFONÍA MÓVIL CELULAR",
+    "industria_id": 155
+  },
+  {
+    "actividad_id": 471,
+    "codigo": "612020",
+    "nombre": "RADIOCOMUNICACIONES MÓVILES",
+    "industria_id": 155
+  },
+  {
+    "actividad_id": 472,
+    "codigo": "612030",
+    "nombre": "TELEVISIÓN DE PAGO INALÁMBRICA",
+    "industria_id": 155
+  },
+  {
+    "actividad_id": 473,
+    "codigo": "612090",
+    "nombre": "OTROS SERVICIOS DE TELECOMUNICACIONES INALÁMBRICAS N.C.P.",
+    "industria_id": 155
+  },
+  {
+    "actividad_id": 474,
+    "codigo": "613010",
+    "nombre": "TELEFONÍA MÓVIL SATELITAL",
+    "industria_id": 156
+  },
+  {
+    "actividad_id": 475,
+    "codigo": "613020",
+    "nombre": "TELEVISIÓN DE PAGO SATELITAL",
+    "industria_id": 156
+  },
+  {
+    "actividad_id": 476,
+    "codigo": "613090",
+    "nombre": "OTROS SERVICIOS DE TELECOMUNICACIONES POR SATÉLITE N.C.P.",
+    "industria_id": 156
+  },
+  {
+    "actividad_id": 477,
+    "codigo": "619010",
+    "nombre": "CENTROS DE LLAMADOS Y CENTROS DE ACCESO A INTERNET",
+    "industria_id": 157
+  },
+  {
+    "actividad_id": 478,
+    "codigo": "619090",
+    "nombre": "OTRAS ACTIVIDADES DE TELECOMUNICACIONES N.C.P.",
+    "industria_id": 157
+  },
+  {
+    "actividad_id": 479,
+    "codigo": "620100",
+    "nombre": "ACTIVIDADES DE PROGRAMACIÓN INFORMÁTICA",
+    "industria_id": 158
+  },
+  {
+    "actividad_id": 480,
+    "codigo": "620200",
+    "nombre": "ACTIVIDADES DE CONSULTORÍA DE INFORMÁTICA Y DE GESTIÓN DE INSTALACIONES INFORMÁTICAS",
+    "industria_id": 158
+  },
+  {
+    "actividad_id": 481,
+    "codigo": "620900",
+    "nombre": "OTRAS ACTIVIDADES DE TECNOLOGÍA DE LA INFORMACIÓN Y DE SERVICIOS INFORMÁTICOS",
+    "industria_id": 158
+  },
+  {
+    "actividad_id": 482,
+    "codigo": "631100",
+    "nombre": "PROCESAMIENTO DE DATOS, HOSPEDAJE Y ACTIVIDADES CONEXAS",
+    "industria_id": 159
+  },
+  {
+    "actividad_id": 483,
+    "codigo": "631200",
+    "nombre": "PORTALES WEB",
+    "industria_id": 159
+  },
+  {
+    "actividad_id": 484,
+    "codigo": "639100",
+    "nombre": "ACTIVIDADES DE AGENCIAS DE NOTICIAS",
+    "industria_id": 160
+  },
+  {
+    "actividad_id": 485,
+    "codigo": "639900",
+    "nombre": "OTRAS ACTIVIDADES DE SERVICIOS DE INFORMACIÓN N.C.P.",
+    "industria_id": 160
+  },
+  {
+    "actividad_id": 486,
+    "codigo": "641100",
+    "nombre": "BANCA CENTRAL",
+    "industria_id": 161
+  },
+  {
+    "actividad_id": 487,
+    "codigo": "641910",
+    "nombre": "ACTIVIDADES BANCARIAS",
+    "industria_id": 161
+  },
+  {
+    "actividad_id": 488,
+    "codigo": "641990",
+    "nombre": "OTROS TIPOS DE INTERMEDIACIÓN MONETARIA N.C.P.",
+    "industria_id": 161
+  },
+  {
+    "actividad_id": 489,
+    "codigo": "642000",
+    "nombre": "ACTIVIDADES DE SOCIEDADES DE CARTERA",
+    "industria_id": 162
+  },
+  {
+    "actividad_id": 490,
+    "codigo": "643000",
+    "nombre": "FONDOS Y SOCIEDADES DE INVERSIÓN Y ENTIDADES FINANCIERAS SIMILARES",
+    "industria_id": 163
+  },
+  {
+    "actividad_id": 491,
+    "codigo": "649100",
+    "nombre": "LEASING FINANCIERO",
+    "industria_id": 164
+  },
+  {
+    "actividad_id": 492,
+    "codigo": "649201",
+    "nombre": "FINANCIERAS",
+    "industria_id": 164
+  },
+  {
+    "actividad_id": 493,
+    "codigo": "649202",
+    "nombre": "ACTIVIDADES DE CRÉDITO PRENDARIO",
+    "industria_id": 164
+  },
+  {
+    "actividad_id": 494,
+    "codigo": "649203",
+    "nombre": "CAJAS DE COMPENSACIÓN",
+    "industria_id": 164
+  },
+  {
+    "actividad_id": 495,
+    "codigo": "649209",
+    "nombre": "OTRAS ACTIVIDADES DE CONCESIÓN DE CRÉDITO N.C.P.",
+    "industria_id": 164
+  },
+  {
+    "actividad_id": 496,
+    "codigo": "649900",
+    "nombre": "OTRAS ACTIVIDADES DE SERVICIOS FINANCIEROS, EXCEPTO LAS DE SEGUROS Y FONDOS DE PENSIONES N.C.P.",
+    "industria_id": 164
+  },
+  {
+    "actividad_id": 497,
+    "codigo": "651100",
+    "nombre": "SEGUROS DE VIDA",
+    "industria_id": 165
+  },
+  {
+    "actividad_id": 498,
+    "codigo": "651210",
+    "nombre": "SEGUROS GENERALES, EXCEPTO ACTIVIDADES DE ISAPRES",
+    "industria_id": 165
+  },
+  {
+    "actividad_id": 499,
+    "codigo": "651220",
+    "nombre": "ACTIVIDADES DE ISAPRES",
+    "industria_id": 165
+  },
+  {
+    "actividad_id": 500,
+    "codigo": "652000",
+    "nombre": "REASEGUROS",
+    "industria_id": 166
+  },
+  {
+    "actividad_id": 501,
+    "codigo": "653000",
+    "nombre": "FONDOS DE PENSIONES",
+    "industria_id": 167
+  },
+  {
+    "actividad_id": 502,
+    "codigo": "661100",
+    "nombre": "ADMINISTRACIÓN DE MERCADOS FINANCIEROS",
+    "industria_id": 168
+  },
+  {
+    "actividad_id": 503,
+    "codigo": "661201",
+    "nombre": "ACTIVIDADES DE SECURITIZADORAS",
+    "industria_id": 168
+  },
+  {
+    "actividad_id": 504,
+    "codigo": "661202",
+    "nombre": "CORREDORES DE BOLSA",
+    "industria_id": 168
+  },
+  {
+    "actividad_id": 505,
+    "codigo": "661203",
+    "nombre": "AGENTES DE VALORES",
+    "industria_id": 168
+  },
+  {
+    "actividad_id": 506,
+    "codigo": "661204",
+    "nombre": "ACTIVIDADES DE CASAS DE CAMBIO Y OPERADORES DE DIVISA",
+    "industria_id": 168
+  },
+  {
+    "actividad_id": 507,
+    "codigo": "661209",
+    "nombre": "OTROS SERVICIOS DE CORRETAJE DE VALORES Y COMMODITIES N.C.P.",
+    "industria_id": 168
+  },
+  {
+    "actividad_id": 508,
+    "codigo": "661901",
+    "nombre": "ACTIVIDADES DE CÁMARAS DE COMPENSACIÓN",
+    "industria_id": 168
+  },
+  {
+    "actividad_id": 509,
+    "codigo": "661902",
+    "nombre": "ADMINISTRACIÓN DE TARJETAS DE CRÉDITO",
+    "industria_id": 168
+  },
+  {
+    "actividad_id": 510,
+    "codigo": "661903",
+    "nombre": "EMPRESAS DE ASESORÍA Y CONSULTORÍA EN INVERSIÓN FINANCIERA; SOCIEDADES DE APOYO AL GIRO",
+    "industria_id": 168
+  },
+  {
+    "actividad_id": 511,
+    "codigo": "661904",
+    "nombre": "ACTIVIDADES DE CLASIFICADORAS DE RIESGO",
+    "industria_id": 168
+  },
+  {
+    "actividad_id": 512,
+    "codigo": "661909",
+    "nombre": "OTRAS ACTIVIDADES AUXILIARES DE LAS ACTIVIDADES DE SERVICIOS FINANCIEROS N.C.P.",
+    "industria_id": 168
+  },
+  {
+    "actividad_id": 513,
+    "codigo": "662100",
+    "nombre": "EVALUACIÓN DE RIESGOS Y DAÑOS (INCLUYE ACTIVIDADES DE LIQUIDADORES DE SEGUROS)",
+    "industria_id": 169
+  },
+  {
+    "actividad_id": 514,
+    "codigo": "662200",
+    "nombre": "ACTIVIDADES DE AGENTES Y CORREDORES DE SEGUROS",
+    "industria_id": 169
+  },
+  {
+    "actividad_id": 515,
+    "codigo": "662900",
+    "nombre": "OTRAS ACTIVIDADES AUXILIARES DE LAS ACTIVIDADES DE SEGUROS Y FONDOS DE PENSIONES",
+    "industria_id": 169
+  },
+  {
+    "actividad_id": 516,
+    "codigo": "663010",
+    "nombre": "ADMINISTRADORAS DE FONDOS DE PENSIONES (AFP)",
+    "industria_id": 170
+  },
+  {
+    "actividad_id": 517,
+    "codigo": "663091",
+    "nombre": "ADMINISTRADORAS DE FONDOS DE INVERSIÓN",
+    "industria_id": 170
+  },
+  {
+    "actividad_id": 518,
+    "codigo": "663092",
+    "nombre": "ADMINISTRADORAS DE FONDOS MUTUOS",
+    "industria_id": 170
+  },
+  {
+    "actividad_id": 519,
+    "codigo": "663093",
+    "nombre": "ADMINISTRADORAS DE FICES (FONDOS DE INVERSIÓN DE CAPITAL EXTRANJERO)",
+    "industria_id": 170
+  },
+  {
+    "actividad_id": 520,
+    "codigo": "663094",
+    "nombre": "ADMINISTRADORAS DE FONDOS PARA LA VIVIENDA",
+    "industria_id": 170
+  },
+  {
+    "actividad_id": 521,
+    "codigo": "663099",
+    "nombre": "ADMINISTRADORAS DE FONDOS PARA OTROS FINES N.C.P.",
+    "industria_id": 170
+  },
+  {
+    "actividad_id": 522,
+    "codigo": "681011",
+    "nombre": "ALQUILER DE BIENES INMUEBLES AMOBLADOS O CON EQUIPOS Y MAQUINARIAS",
+    "industria_id": 171
+  },
+  {
+    "actividad_id": 523,
+    "codigo": "681012",
+    "nombre": "COMPRA, VENTA Y ALQUILER (EXCEPTO AMOBLADOS) DE INMUEBLES",
+    "industria_id": 171
+  },
+  {
+    "actividad_id": 524,
+    "codigo": "681020",
+    "nombre": "SERVICIOS IMPUTADOS DE ALQUILER DE VIVIENDAS",
+    "industria_id": 171
+  },
+  {
+    "actividad_id": 525,
+    "codigo": "682000",
+    "nombre": "ACTIVIDADES INMOBILIARIAS REALIZADAS A CAMBIO DE UNA RETRIBUCIÓN O POR CONTRATA",
+    "industria_id": 172
+  },
+  {
+    "actividad_id": 526,
+    "codigo": "691001",
+    "nombre": "SERVICIOS DE ASESORAMIENTO Y REPRESENTACIÓN JURÍDICA",
+    "industria_id": 173
+  },
+  {
+    "actividad_id": 527,
+    "codigo": "691002",
+    "nombre": "SERVICIO NOTARIAL",
+    "industria_id": 173
+  },
+  {
+    "actividad_id": 528,
+    "codigo": "691003",
+    "nombre": "CONSERVADOR DE BIENES RAÍCES",
+    "industria_id": 173
+  },
+  {
+    "actividad_id": 529,
+    "codigo": "691004",
+    "nombre": "RECEPTORES JUDICIALES",
+    "industria_id": 173
+  },
+  {
+    "actividad_id": 530,
+    "codigo": "691009",
+    "nombre": "SERVICIOS DE ARBITRAJE; SÍNDICOS DE QUIEBRA Y PERITOS JUDICIALES; OTRAS ACTIVIDADES JURÍDICAS N.C.P.",
+    "industria_id": 173
+  },
+  {
+    "actividad_id": 531,
+    "codigo": "692000",
+    "nombre": "ACTIVIDADES DE CONTABILIDAD, TENEDURÍA DE LIBROS Y AUDITORÍA; CONSULTORÍA FISCAL",
+    "industria_id": 174
+  },
+  {
+    "actividad_id": 532,
+    "codigo": "701000",
+    "nombre": "ACTIVIDADES DE OFICINAS PRINCIPALES",
+    "industria_id": 175
+  },
+  {
+    "actividad_id": 533,
+    "codigo": "702000",
+    "nombre": "ACTIVIDADES DE CONSULTORÍA DE GESTIÓN",
+    "industria_id": 176
+  },
+  {
+    "actividad_id": 534,
+    "codigo": "711001",
+    "nombre": "SERVICIOS DE ARQUITECTURA (DISEÑO DE EDIFICIOS, DIBUJO DE PLANOS DE CONSTRUCCIÓN, ENTRE OTROS)",
+    "industria_id": 177
+  },
+  {
+    "actividad_id": 535,
+    "codigo": "711002",
+    "nombre": "EMPRESAS DE SERVICIOS DE INGENIERÍA Y ACTIVIDADES CONEXAS DE CONSULTORÍA TÉCNICA",
+    "industria_id": 177
+  },
+  {
+    "actividad_id": 536,
+    "codigo": "711003",
+    "nombre": "SERVICIOS PROFESIONALES DE INGENIERÍA Y ACTIVIDADES CONEXAS DE CONSULTORÍA TÉCNICA",
+    "industria_id": 177
+  },
+  {
+    "actividad_id": 537,
+    "codigo": "712001",
+    "nombre": "ACTIVIDADES DE PLANTAS DE REVISIÓN TÉCNICA PARA VEHÍCULOS AUTOMOTORES",
+    "industria_id": 178
+  },
+  {
+    "actividad_id": 538,
+    "codigo": "712009",
+    "nombre": "OTROS SERVICIOS DE ENSAYOS Y ANÁLISIS TÉCNICOS (EXCEPTO ACTIVIDADES DE PLANTAS DE REVISIÓN TÉCNICA)",
+    "industria_id": 178
+  },
+  {
+    "actividad_id": 539,
+    "codigo": "721000",
+    "nombre": "INVESTIGACIONES Y DESARROLLO EXPERIMENTAL EN EL CAMPO DE LAS CIENCIAS NATURALES Y LA INGENIERÍA",
+    "industria_id": 179
+  },
+  {
+    "actividad_id": 540,
+    "codigo": "722000",
+    "nombre": "INVESTIGACIONES Y DESARROLLO EXPERIMENTAL EN EL CAMPO DE LAS CIENCIAS SOCIALES Y LAS HUMANIDADES",
+    "industria_id": 180
+  },
+  {
+    "actividad_id": 541,
+    "codigo": "731001",
+    "nombre": "SERVICIOS DE PUBLICIDAD PRESTADOS POR EMPRESAS",
+    "industria_id": 181
+  },
+  {
+    "actividad_id": 542,
+    "codigo": "731002",
+    "nombre": "SERVICIOS DE PUBLICIDAD PRESTADOS POR PROFESIONALES",
+    "industria_id": 181
+  },
+  {
+    "actividad_id": 543,
+    "codigo": "732000",
+    "nombre": "ESTUDIOS DE MERCADO Y ENCUESTAS DE OPINIÓN PÚBLICA",
+    "industria_id": 182
+  },
+  {
+    "actividad_id": 544,
+    "codigo": "741001",
+    "nombre": "ACTIVIDADES DE DISEÑO DE VESTUARIO",
+    "industria_id": 183
+  },
+  {
+    "actividad_id": 545,
+    "codigo": "741002",
+    "nombre": "ACTIVIDADES DE DISEÑO Y DECORACIÓN DE INTERIORES",
+    "industria_id": 183
+  },
+  {
+    "actividad_id": 546,
+    "codigo": "741009",
+    "nombre": "OTRAS ACTIVIDADES ESPECIALIZADAS DE DISEÑO N.C.P.",
+    "industria_id": 183
+  },
+  {
+    "actividad_id": 547,
+    "codigo": "742001",
+    "nombre": "SERVICIOS DE REVELADO, IMPRESIÓN Y AMPLIACIÓN DE FOTOGRAFÍAS",
+    "industria_id": 184
+  },
+  {
+    "actividad_id": 548,
+    "codigo": "742002",
+    "nombre": "SERVICIOS Y ACTIVIDADES DE FOTOGRAFÍA",
+    "industria_id": 184
+  },
+  {
+    "actividad_id": 549,
+    "codigo": "742003",
+    "nombre": "SERVICIOS PERSONALES DE FOTOGRAFÍA",
+    "industria_id": 184
+  },
+  {
+    "actividad_id": 550,
+    "codigo": "749001",
+    "nombre": "ASESORÍA Y GESTIÓN EN LA COMPRA O VENTA DE PEQUEÑAS Y MEDIANAS EMPRESAS",
+    "industria_id": 185
+  },
+  {
+    "actividad_id": 551,
+    "codigo": "749002",
+    "nombre": "SERVICIOS DE TRADUCCIÓN E INTERPRETACIÓN PRESTADOS POR EMPRESAS",
+    "industria_id": 185
+  },
+  {
+    "actividad_id": 552,
+    "codigo": "749003",
+    "nombre": "SERVICIOS PERSONALES DE TRADUCCIÓN E INTERPRETACIÓN",
+    "industria_id": 185
+  },
+  {
+    "actividad_id": 553,
+    "codigo": "749004",
+    "nombre": "ACTIVIDADES DE AGENCIAS Y AGENTES DE REPRESENTACIÓN DE ACTORES, DEPORTISTAS Y OTRAS FIGURAS PÚBLICAS",
+    "industria_id": 185
+  },
+  {
+    "actividad_id": 554,
+    "codigo": "749009",
+    "nombre": "OTRAS ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS N.C.P.",
+    "industria_id": 185
+  },
+  {
+    "actividad_id": 555,
+    "codigo": "750001",
+    "nombre": "ACTIVIDADES DE CLÍNICAS VETERINARIAS",
+    "industria_id": 186
+  },
+  {
+    "actividad_id": 556,
+    "codigo": "750002",
+    "nombre": "ACTIVIDADES DE VETERINARIOS, TÉCNICOS Y OTRO PERSONAL AUXILIAR, PRESTADOS DE FORMA INDEPENDIENTE",
+    "industria_id": 186
+  },
+  {
+    "actividad_id": 557,
+    "codigo": "771000",
+    "nombre": "ALQUILER DE VEHÍCULOS AUTOMOTORES SIN CHOFER",
+    "industria_id": 187
+  },
+  {
+    "actividad_id": 558,
+    "codigo": "772100",
+    "nombre": "ALQUILER Y ARRENDAMIENTO DE EQUIPO RECREATIVO Y DEPORTIVO",
+    "industria_id": 188
+  },
+  {
+    "actividad_id": 559,
+    "codigo": "772200",
+    "nombre": "ALQUILER DE CINTAS DE VIDEO Y DISCOS",
+    "industria_id": 188
+  },
+  {
+    "actividad_id": 560,
+    "codigo": "772900",
+    "nombre": "ALQUILER DE OTROS EFECTOS PERSONALES Y ENSERES DOMÉSTICOS (INCLUYE MOBILIARIO PARA EVENTOS)",
+    "industria_id": 188
+  },
+  {
+    "actividad_id": 561,
+    "codigo": "773001",
+    "nombre": "ALQUILER DE EQUIPOS DE TRANSPORTE SIN OPERARIO, EXCEPTO VEHÍCULOS AUTOMOTORES",
+    "industria_id": 189
+  },
+  {
+    "actividad_id": 562,
+    "codigo": "773002",
+    "nombre": "ALQUILER DE MAQUINARIA Y EQUIPO AGROPECUARIO, FORESTAL, DE CONSTRUCCIÓN E ING. CIVIL, SIN OPERARIOS",
+    "industria_id": 189
+  },
+  {
+    "actividad_id": 563,
+    "codigo": "773003",
+    "nombre": "ALQUILER DE MAQUINARIA Y EQUIPO DE OFICINA, SIN OPERARIOS (SIN SERVICIO ADMINISTRATIVO)",
+    "industria_id": 189
+  },
+  {
+    "actividad_id": 564,
+    "codigo": "773009",
+    "nombre": "ALQUILER DE OTROS TIPOS DE MAQUINARIAS Y EQUIPOS SIN OPERARIO N.C.P.",
+    "industria_id": 189
+  },
+  {
+    "actividad_id": 565,
+    "codigo": "774000",
+    "nombre": "ARRENDAMIENTO DE PROPIEDAD INTELECTUAL Y SIMILARES, EXCEPTO OBRAS PROTEGIDAS POR DERECHOS DE AUTOR",
+    "industria_id": 190
+  },
+  {
+    "actividad_id": 566,
+    "codigo": "781000",
+    "nombre": "ACTIVIDADES DE AGENCIAS DE EMPLEO",
+    "industria_id": 191
+  },
+  {
+    "actividad_id": 567,
+    "codigo": "782000",
+    "nombre": "ACTIVIDADES DE AGENCIAS DE EMPLEO TEMPORAL (INCLUYE EMPRESAS DE SERVICIOS TRANSITORIOS)",
+    "industria_id": 192
+  },
+  {
+    "actividad_id": 568,
+    "codigo": "783000",
+    "nombre": "OTRAS ACTIVIDADES DE DOTACIÓN DE RECURSOS HUMANOS",
+    "industria_id": 193
+  },
+  {
+    "actividad_id": 569,
+    "codigo": "791100",
+    "nombre": "ACTIVIDADES DE AGENCIAS DE VIAJES",
+    "industria_id": 194
+  },
+  {
+    "actividad_id": 570,
+    "codigo": "791200",
+    "nombre": "ACTIVIDADES DE OPERADORES TURÍSTICOS",
+    "industria_id": 194
+  },
+  {
+    "actividad_id": 571,
+    "codigo": "799000",
+    "nombre": "OTROS SERVICIOS DE RESERVAS Y ACTIVIDADES CONEXAS (INCLUYE VENTA DE ENTRADAS PARA TEATRO, Y OTROS)",
+    "industria_id": 195
+  },
+  {
+    "actividad_id": 572,
+    "codigo": "801001",
+    "nombre": "SERVICIOS DE SEGURIDAD PRIVADA PRESTADOS POR EMPRESAS",
+    "industria_id": 196
+  },
+  {
+    "actividad_id": 573,
+    "codigo": "801002",
+    "nombre": "SERVICIO DE TRANSPORTE DE VALORES EN VEHÍCULOS BLINDADOS",
+    "industria_id": 196
+  },
+  {
+    "actividad_id": 574,
+    "codigo": "801003",
+    "nombre": "SERVICIOS DE SEGURIDAD PRIVADA PRESTADOS POR INDEPENDIENTES",
+    "industria_id": 196
+  },
+  {
+    "actividad_id": 575,
+    "codigo": "802000",
+    "nombre": "ACTIVIDADES DE SERVICIOS DE SISTEMAS DE SEGURIDAD (INCLUYE SERVICIOS DE CERRAJERÍA)",
+    "industria_id": 197
+  },
+  {
+    "actividad_id": 576,
+    "codigo": "803000",
+    "nombre": "ACTIVIDADES DE INVESTIGACIÓN (INCLUYE ACTIVIDADES DE INVESTIGADORES Y DETECTIVES PRIVADOS)",
+    "industria_id": 198
+  },
+  {
+    "actividad_id": 577,
+    "codigo": "811000",
+    "nombre": "ACTIVIDADES COMBINADAS DE APOYO A INSTALACIONES",
+    "industria_id": 199
+  },
+  {
+    "actividad_id": 578,
+    "codigo": "812100",
+    "nombre": "LIMPIEZA GENERAL DE EDIFICIOS",
+    "industria_id": 200
+  },
+  {
+    "actividad_id": 579,
+    "codigo": "812901",
+    "nombre": "DESRATIZACIÓN, DESINFECCIÓN Y EXTERMINIO DE PLAGAS NO AGRÍCOLAS",
+    "industria_id": 200
+  },
+  {
+    "actividad_id": 580,
+    "codigo": "812909",
+    "nombre": "OTRAS ACTIVIDADES DE LIMPIEZA DE EDIFICIOS E INSTALACIONES INDUSTRIALES N.C.P.",
+    "industria_id": 200
+  },
+  {
+    "actividad_id": 581,
+    "codigo": "813000",
+    "nombre": "ACTIVIDADES DE PAISAJISMO, SERVICIOS DE JARDINERÍA Y SERVICIOS CONEXOS",
+    "industria_id": 201
+  },
+  {
+    "actividad_id": 582,
+    "codigo": "821100",
+    "nombre": "ACTIVIDADES COMBINADAS DE SERVICIOS ADMINISTRATIVOS DE OFICINA",
+    "industria_id": 202
+  },
+  {
+    "actividad_id": 583,
+    "codigo": "821900",
+    "nombre": "FOTOCOPIADO, PREPARACIÓN DE DOCUMENTOS Y OTRAS ACTIVIDADES ESPECIALIZADAS DE APOYO DE OFICINA",
+    "industria_id": 202
+  },
+  {
+    "actividad_id": 584,
+    "codigo": "822000",
+    "nombre": "ACTIVIDADES DE CALL-CENTER",
+    "industria_id": 203
+  },
+  {
+    "actividad_id": 585,
+    "codigo": "823000",
+    "nombre": "ORGANIZACIÓN DE CONVENCIONES Y EXPOSICIONES COMERCIALES",
+    "industria_id": 204
+  },
+  {
+    "actividad_id": 586,
+    "codigo": "829110",
+    "nombre": "ACTIVIDADES DE AGENCIAS DE COBRO",
+    "industria_id": 205
+  },
+  {
+    "actividad_id": 587,
+    "codigo": "829120",
+    "nombre": "ACTIVIDADES DE AGENCIAS DE CALIFICACIÓN CREDITICIA",
+    "industria_id": 205
+  },
+  {
+    "actividad_id": 588,
+    "codigo": "829200",
+    "nombre": "ACTIVIDADES DE ENVASADO Y EMPAQUETADO",
+    "industria_id": 205
+  },
+  {
+    "actividad_id": 589,
+    "codigo": "829900",
+    "nombre": "OTRAS ACTIVIDADES DE SERVICIOS DE APOYO A LAS EMPRESAS N.C.P.",
+    "industria_id": 205
+  },
+  {
+    "actividad_id": 590,
+    "codigo": "841100",
+    "nombre": "ACTIVIDADES DE LA ADMINISTRACIÓN PÚBLICA EN GENERAL",
+    "industria_id": 206
+  },
+  {
+    "actividad_id": 591,
+    "codigo": "841200",
+    "nombre": "REGULACIÓN DE LAS ACTIVIDADES DE ORGANISMOS QUE PRESTAN SERVICIOS SANITARIOS, EDUCATIVOS, CULTURALES",
+    "industria_id": 206
+  },
+  {
+    "actividad_id": 592,
+    "codigo": "841300",
+    "nombre": "REGULACIÓN Y FACILITACIÓN DE LA ACTIVIDAD ECONÓMICA",
+    "industria_id": 206
+  },
+  {
+    "actividad_id": 593,
+    "codigo": "842100",
+    "nombre": "RELACIONES EXTERIORES",
+    "industria_id": 207
+  },
+  {
+    "actividad_id": 594,
+    "codigo": "842200",
+    "nombre": "ACTIVIDADES DE DEFENSA",
+    "industria_id": 207
+  },
+  {
+    "actividad_id": 595,
+    "codigo": "842300",
+    "nombre": "ACTIVIDADES DE MANTENIMIENTO DEL ORDEN PÚBLICO Y DE SEGURIDAD",
+    "industria_id": 207
+  },
+  {
+    "actividad_id": 596,
+    "codigo": "843010",
+    "nombre": "FONDO NACIONAL DE SALUD (FONASA)",
+    "industria_id": 208
+  },
+  {
+    "actividad_id": 597,
+    "codigo": "843020",
+    "nombre": "INSTITUTO DE PREVISIÓN SOCIAL (IPS)",
+    "industria_id": 208
+  },
+  {
+    "actividad_id": 598,
+    "codigo": "843090",
+    "nombre": "OTROS PLANES DE SEGURIDAD SOCIAL DE AFILIACIÓN OBLIGATORIA N.C.P.",
+    "industria_id": 208
+  },
+  {
+    "actividad_id": 599,
+    "codigo": "850011",
+    "nombre": "ENSEÑANZA PREESCOLAR PÚBLICA",
+    "industria_id": 209
+  },
+  {
+    "actividad_id": 600,
+    "codigo": "850012",
+    "nombre": "ENSEÑANZA PRIMARIA, SECUNDARIA CIENTÍFICO HUMANISTA Y TÉCNICO PROFESIONAL PÚBLICA",
+    "industria_id": 209
+  },
+  {
+    "actividad_id": 601,
+    "codigo": "850021",
+    "nombre": "ENSEÑANZA PREESCOLAR PRIVADA",
+    "industria_id": 209
+  },
+  {
+    "actividad_id": 602,
+    "codigo": "850022",
+    "nombre": "ENSEÑANZA PRIMARIA, SECUNDARIA CIENTÍFICO HUMANISTA Y TÉCNICO PROFESIONAL PRIVADA",
+    "industria_id": 209
+  },
+  {
+    "actividad_id": 603,
+    "codigo": "853110",
+    "nombre": "ENSEÑANZA SUPERIOR EN UNIVERSIDADES PÚBLICAS",
+    "industria_id": 210
+  },
+  {
+    "actividad_id": 604,
+    "codigo": "853120",
+    "nombre": "ENSEÑANZA SUPERIOR EN UNIVERSIDADES PRIVADAS",
+    "industria_id": 210
+  },
+  {
+    "actividad_id": 605,
+    "codigo": "853201",
+    "nombre": "ENSEÑANZA SUPERIOR EN INSTITUTOS PROFESIONALES",
+    "industria_id": 210
+  },
+  {
+    "actividad_id": 606,
+    "codigo": "853202",
+    "nombre": "ENSEÑANZA SUPERIOR EN CENTROS DE FORMACIÓN TÉCNICA",
+    "industria_id": 210
+  },
+  {
+    "actividad_id": 607,
+    "codigo": "854100",
+    "nombre": "ENSEÑANZA DEPORTIVA Y RECREATIVA",
+    "industria_id": 211
+  },
+  {
+    "actividad_id": 608,
+    "codigo": "854200",
+    "nombre": "ENSEÑANZA CULTURAL",
+    "industria_id": 211
+  },
+  {
+    "actividad_id": 609,
+    "codigo": "854901",
+    "nombre": "ENSEÑANZA PREUNIVERSITARIA",
+    "industria_id": 211
+  },
+  {
+    "actividad_id": 610,
+    "codigo": "854902",
+    "nombre": "SERVICIOS PERSONALES DE EDUCACIÓN",
+    "industria_id": 211
+  },
+  {
+    "actividad_id": 611,
+    "codigo": "854909",
+    "nombre": "OTROS TIPOS DE ENSEÑANZA N.C.P.",
+    "industria_id": 211
+  },
+  {
+    "actividad_id": 612,
+    "codigo": "855000",
+    "nombre": "ACTIVIDADES DE APOYO A LA ENSEÑANZA",
+    "industria_id": 212
+  },
+  {
+    "actividad_id": 613,
+    "codigo": "861010",
+    "nombre": "ACTIVIDADES DE HOSPITALES Y CLÍNICAS PÚBLICAS",
+    "industria_id": 213
+  },
+  {
+    "actividad_id": 614,
+    "codigo": "861020",
+    "nombre": "ACTIVIDADES DE HOSPITALES Y CLÍNICAS PRIVADAS",
+    "industria_id": 213
+  },
+  {
+    "actividad_id": 615,
+    "codigo": "862010",
+    "nombre": "ACTIVIDADES DE CENTROS DE SALUD MUNICIPALIZADOS (SERVICIOS DE SALUD PÚBLICA)",
+    "industria_id": 214
+  },
+  {
+    "actividad_id": 616,
+    "codigo": "862021",
+    "nombre": "CENTROS MÉDICOS PRIVADOS (ESTABLECIMIENTOS DE ATENCIÓN AMBULATORIA)",
+    "industria_id": 214
+  },
+  {
+    "actividad_id": 617,
+    "codigo": "862022",
+    "nombre": "CENTROS DE ATENCIÓN ODONTOLÓGICA PRIVADOS (ESTABLECIMIENTOS DE ATENCIÓN AMBULATORIA)",
+    "industria_id": 214
+  },
+  {
+    "actividad_id": 618,
+    "codigo": "862031",
+    "nombre": "SERVICIOS DE MÉDICOS PRESTADOS DE FORMA INDEPENDIENTE",
+    "industria_id": 214
+  },
+  {
+    "actividad_id": 619,
+    "codigo": "862032",
+    "nombre": "SERVICIOS DE ODONTÓLOGOS PRESTADOS DE FORMA INDEPENDIENTE",
+    "industria_id": 214
+  },
+  {
+    "actividad_id": 620,
+    "codigo": "869010",
+    "nombre": "ACTIVIDADES DE LABORATORIOS CLÍNICOS Y BANCOS DE SANGRE",
+    "industria_id": 215
+  },
+  {
+    "actividad_id": 621,
+    "codigo": "869091",
+    "nombre": "OTROS SERVICIOS DE ATENCIÓN DE LA SALUD HUMANA PRESTADOS POR EMPRESAS",
+    "industria_id": 215
+  },
+  {
+    "actividad_id": 622,
+    "codigo": "869092",
+    "nombre": "SERVICIOS PRESTADOS DE FORMA INDEPENDIENTE POR OTROS PROFESIONALES DE LA SALUD",
+    "industria_id": 215
+  },
+  {
+    "actividad_id": 623,
+    "codigo": "871000",
+    "nombre": "ACTIVIDADES DE ATENCIÓN DE ENFERMERÍA EN INSTITUCIONES",
+    "industria_id": 216
+  },
+  {
+    "actividad_id": 624,
+    "codigo": "872000",
+    "nombre": "ACTIVIDADES DE ATENCIÓN EN INSTITUCIONES PARA PERSONAS CON DISCAPACIDAD MENTAL Y TOXICÓMANOS",
+    "industria_id": 217
+  },
+  {
+    "actividad_id": 625,
+    "codigo": "873000",
+    "nombre": "ACTIVIDADES DE ATENCIÓN EN INSTITUCIONES PARA PERSONAS DE EDAD Y PERSONAS CON DISCAPACIDAD FÍSICA",
+    "industria_id": 218
+  },
+  {
+    "actividad_id": 626,
+    "codigo": "879000",
+    "nombre": "OTRAS ACTIVIDADES DE ATENCIÓN EN INSTITUCIONES",
+    "industria_id": 219
+  },
+  {
+    "actividad_id": 627,
+    "codigo": "881000",
+    "nombre": "ACTIVIDADES DE ASISTENCIA SOCIAL SIN ALOJAMIENTO PARA PERSONAS DE EDAD Y PERSONAS CON DISCAPACIDAD",
+    "industria_id": 220
+  },
+  {
+    "actividad_id": 628,
+    "codigo": "889000",
+    "nombre": "OTRAS ACTIVIDADES DE ASISTENCIA SOCIAL SIN ALOJAMIENTO",
+    "industria_id": 221
+  },
+  {
+    "actividad_id": 629,
+    "codigo": "900001",
+    "nombre": "SERVICIOS DE PRODUCCIÓN DE OBRAS DE TEATRO, CONCIERTOS, ESPECTÁCULOS DE DANZA, OTRAS PROD. ESCÉNICAS",
+    "industria_id": 222
+  },
+  {
+    "actividad_id": 630,
+    "codigo": "900002",
+    "nombre": "ACTIVIDADES ARTÍSTICAS REALIZADAS POR BANDAS DE MÚSICA, COMPAÑÍAS DE TEATRO, CIRCENSES Y SIMILARES",
+    "industria_id": 222
+  },
+  {
+    "actividad_id": 631,
+    "codigo": "900003",
+    "nombre": "ACTIVIDADES DE ARTISTAS REALIZADAS DE FORMA INDEPENDIENTE: ACTORES, MÚSICOS, ESCRITORES, ENTRE OTROS",
+    "industria_id": 222
+  },
+  {
+    "actividad_id": 632,
+    "codigo": "900004",
+    "nombre": "SERVICIOS PRESTADOS POR PERIODISTAS INDEPENDIENTES",
+    "industria_id": 222
+  },
+  {
+    "actividad_id": 633,
+    "codigo": "900009",
+    "nombre": "OTRAS ACTIVIDADES CREATIVAS, ARTÍSTICAS Y DE ENTRETENIMIENTO N.C.P.",
+    "industria_id": 222
+  },
+  {
+    "actividad_id": 634,
+    "codigo": "910100",
+    "nombre": "ACTIVIDADES DE BIBLIOTECAS Y ARCHIVOS",
+    "industria_id": 223
+  },
+  {
+    "actividad_id": 635,
+    "codigo": "910200",
+    "nombre": "ACTIVIDADES DE MUSEOS, GESTIÓN DE LUGARES Y EDIFICIOS HISTÓRICOS",
+    "industria_id": 223
+  },
+  {
+    "actividad_id": 636,
+    "codigo": "910300",
+    "nombre": "ACTIVIDADES DE JARDINES BOTÁNICOS, ZOOLÓGICOS Y RESERVAS NATURALES",
+    "industria_id": 223
+  },
+  {
+    "actividad_id": 637,
+    "codigo": "920010",
+    "nombre": "ACTIVIDADES DE CASINOS DE JUEGOS",
+    "industria_id": 224
+  },
+  {
+    "actividad_id": 638,
+    "codigo": "920090",
+    "nombre": "OTRAS ACTIVIDADES DE JUEGOS DE AZAR Y APUESTAS N.C.P.",
+    "industria_id": 224
+  },
+  {
+    "actividad_id": 639,
+    "codigo": "931101",
+    "nombre": "HIPÓDROMOS",
+    "industria_id": 225
+  },
+  {
+    "actividad_id": 640,
+    "codigo": "931102",
+    "nombre": "GESTIÓN DE SALAS DE BILLAR; GESTIÓN DE SALAS DE BOLOS (BOWLING)",
+    "industria_id": 225
+  },
+  {
+    "actividad_id": 641,
+    "codigo": "931109",
+    "nombre": "GESTIÓN DE OTRAS INSTALACIONES DEPORTIVAS N.C.P.",
+    "industria_id": 225
+  },
+  {
+    "actividad_id": 642,
+    "codigo": "931201",
+    "nombre": "ACTIVIDADES DE CLUBES DE FÚTBOL AMATEUR Y PROFESIONAL",
+    "industria_id": 225
+  },
+  {
+    "actividad_id": 643,
+    "codigo": "931209",
+    "nombre": "ACTIVIDADES DE OTROS CLUBES DEPORTIVOS N.C.P.",
+    "industria_id": 225
+  },
+  {
+    "actividad_id": 644,
+    "codigo": "931901",
+    "nombre": "PROMOCIÓN Y ORGANIZACIÓN DE COMPETENCIAS DEPORTIVAS",
+    "industria_id": 225
+  },
+  {
+    "actividad_id": 645,
+    "codigo": "931909",
+    "nombre": "OTRAS ACTIVIDADES DEPORTIVAS N.C.P.",
+    "industria_id": 225
+  },
+  {
+    "actividad_id": 646,
+    "codigo": "932100",
+    "nombre": "ACTIVIDADES DE PARQUES DE ATRACCIONES Y PARQUES TEMÁTICOS",
+    "industria_id": 226
+  },
+  {
+    "actividad_id": 647,
+    "codigo": "932901",
+    "nombre": "GESTIÓN DE SALAS DE POOL; GESTIÓN (EXPLOTACIÓN) DE JUEGOS ELECTRÓNICOS",
+    "industria_id": 226
+  },
+  {
+    "actividad_id": 648,
+    "codigo": "932909",
+    "nombre": "OTRAS ACTIVIDADES DE ESPARCIMIENTO Y RECREATIVAS N.C.P.",
+    "industria_id": 226
+  },
+  {
+    "actividad_id": 649,
+    "codigo": "941100",
+    "nombre": "ACTIVIDADES DE ASOCIACIONES EMPRESARIALES Y DE EMPLEADORES",
+    "industria_id": 227
+  },
+  {
+    "actividad_id": 650,
+    "codigo": "941200",
+    "nombre": "ACTIVIDADES DE ASOCIACIONES PROFESIONALES",
+    "industria_id": 227
+  },
+  {
+    "actividad_id": 651,
+    "codigo": "942000",
+    "nombre": "ACTIVIDADES DE SINDICATOS",
+    "industria_id": 228
+  },
+  {
+    "actividad_id": 652,
+    "codigo": "949100",
+    "nombre": "ACTIVIDADES DE ORGANIZACIONES RELIGIOSAS",
+    "industria_id": 229
+  },
+  {
+    "actividad_id": 653,
+    "codigo": "949200",
+    "nombre": "ACTIVIDADES DE ORGANIZACIONES POLÍTICAS",
+    "industria_id": 229
+  },
+  {
+    "actividad_id": 654,
+    "codigo": "949901",
+    "nombre": "ACTIVIDADES DE CENTROS DE MADRES",
+    "industria_id": 229
+  },
+  {
+    "actividad_id": 655,
+    "codigo": "949902",
+    "nombre": "ACTIVIDADES DE CLUBES SOCIALES",
+    "industria_id": 229
+  },
+  {
+    "actividad_id": 656,
+    "codigo": "949903",
+    "nombre": "FUNDACIONES Y CORPORACIONES; ASOCIACIONES QUE PROMUEVEN ACTIVIDADES CULTURALES O RECREATIVAS",
+    "industria_id": 229
+  },
+  {
+    "actividad_id": 657,
+    "codigo": "949904",
+    "nombre": "CONSEJO DE ADMINISTRACIÓN DE EDIFICIOS Y CONDOMINIOS",
+    "industria_id": 229
+  },
+  {
+    "actividad_id": 658,
+    "codigo": "949909",
+    "nombre": "ACTIVIDADES DE OTRAS ASOCIACIONES N.C.P.",
+    "industria_id": 229
+  },
+  {
+    "actividad_id": 659,
+    "codigo": "951100",
+    "nombre": "REPARACIÓN DE COMPUTADORES Y EQUIPO PERIFÉRICO",
+    "industria_id": 230
+  },
+  {
+    "actividad_id": 660,
+    "codigo": "951200",
+    "nombre": "REPARACIÓN DE EQUIPO DE COMUNICACIONES (INCLUYE LA REPARACIÓN TELÉFONOS CELULARES)",
+    "industria_id": 230
+  },
+  {
+    "actividad_id": 661,
+    "codigo": "952100",
+    "nombre": "REPARACIÓN DE APARATOS ELECTRÓNICOS DE CONSUMO (INCLUYE APARATOS DE TELEVISIÓN Y RADIO)",
+    "industria_id": 231
+  },
+  {
+    "actividad_id": 662,
+    "codigo": "952200",
+    "nombre": "REPARACIÓN DE APARATOS DE USO DOMÉSTICO, EQUIPO DOMÉSTICO Y DE JARDINERÍA",
+    "industria_id": 231
+  },
+  {
+    "actividad_id": 663,
+    "codigo": "952300",
+    "nombre": "REPARACIÓN DE CALZADO Y DE ARTÍCULOS DE CUERO",
+    "industria_id": 231
+  },
+  {
+    "actividad_id": 664,
+    "codigo": "952400",
+    "nombre": "REPARACIÓN DE MUEBLES Y ACCESORIOS DOMÉSTICOS",
+    "industria_id": 231
+  },
+  {
+    "actividad_id": 665,
+    "codigo": "952900",
+    "nombre": "REPARACIÓN DE OTROS EFECTOS PERSONALES Y ENSERES DOMÉSTICOS",
+    "industria_id": 231
+  },
+  {
+    "actividad_id": 666,
+    "codigo": "960100",
+    "nombre": "LAVADO Y LIMPIEZA, INCLUIDA LA LIMPIEZA EN SECO, DE PRODUCTOS TEXTILES Y DE PIEL",
+    "industria_id": 232
+  },
+  {
+    "actividad_id": 667,
+    "codigo": "960200",
+    "nombre": "PELUQUERÍA Y OTROS TRATAMIENTOS DE BELLEZA",
+    "industria_id": 232
+  },
+  {
+    "actividad_id": 668,
+    "codigo": "960310",
+    "nombre": "SERVICIOS FUNERARIOS",
+    "industria_id": 232
+  },
+  {
+    "actividad_id": 669,
+    "codigo": "960320",
+    "nombre": "SERVICIOS DE CEMENTERIOS",
+    "industria_id": 232
+  },
+  {
+    "actividad_id": 670,
+    "codigo": "960901",
+    "nombre": "SERVICIOS DE ADIESTRAMIENTO, GUARDERÍA, PELUQUERÍA, PASEO DE MASCOTAS (EXCEPTO ACT. VETERINARIAS)",
+    "industria_id": 232
+  },
+  {
+    "actividad_id": 671,
+    "codigo": "960902",
+    "nombre": "ACTIVIDADES DE SALONES DE MASAJES, BAÑOS TURCOS, SAUNAS, SERVICIO DE BAÑOS PÚBLICOS",
+    "industria_id": 232
+  },
+  {
+    "actividad_id": 672,
+    "codigo": "960909",
+    "nombre": "OTRAS ACTIVIDADES DE SERVICIOS PERSONALES N.C.P.",
+    "industria_id": 232
+  },
+  {
+    "actividad_id": 673,
+    "codigo": "970000",
+    "nombre": "ACTIVIDADES DE LOS HOGARES COMO EMPLEADORES DE PERSONAL DOMÉSTICO",
+    "industria_id": 233
+  },
+  {
+    "actividad_id": 674,
+    "codigo": "990000",
+    "nombre": "ACTIVIDADES DE ORGANIZACIONES Y ÓRGANOS EXTRATERRITORIALES",
+    "industria_id": 234
+  }
+]
